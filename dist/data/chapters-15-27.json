@@ -1,0 +1,912 @@
+[
+  {
+    "id": 15,
+    "title": "Your UI Is Exhausting",
+    "concept": "Cognitive load",
+    "subtitle": "Small uncertainties add up.",
+    "sourceUrl": "https://productdesignpsychology.com/15-your-ui-is-exhausting/",
+    "lesson": "Make the task easier to think through by removing avoidable remembering, decoding, and decisions.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "Every shipping option fits on this screen. Efficient!",
+        "caption": "A parcel booking prototype.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "Which weight goes here? Does insurance include tracking? Where was the size limit?",
+        "caption": "Three small questions become a roadblock.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Jo is solving our screen before solving the delivery.",
+        "caption": "The team traces the extra effort.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let's show the size guide beside the field and ask only relevant questions.",
+        "caption": "A clearer booking path.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "The task itself uses mental effort. Unclear labels and hidden rules add more.",
+      "Show information where it is needed so people do not have to carry it between screens.",
+      "Reveal optional detail when it becomes relevant, while keeping essential choices visible."
+    ],
+    "nuance": "A sparse screen can still be confusing. There is no universal number of buttons or fields that makes every task easy.",
+    "quiz": {
+      "question": "A delivery form asks users to remember a size limit from an earlier page. What helps most?",
+      "options": [
+        "Add a motivational banner",
+        "Show the limit beside the size field",
+        "Make the heading smaller"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Encouragement does not remove the memory burden.",
+        "The needed information is available at the decision.",
+        "Visual quiet alone does not answer the question."
+      ]
+    },
+    "action": "Watch one person complete a core task. Note each pause to remember or decode something, then remove one avoidable demand.",
+    "caseStudy": {
+      "title": "One question at a time",
+      "company": "GOV.UK",
+      "year": "2015",
+      "evidenceLabel": "Documented design practice",
+      "problem": "Government services needed forms that people could navigate without sorting through every question at once.",
+      "change": "GDS used and researched a one-thing-per-page approach in services including Register to vote and GOV.UK Verify.",
+      "outcome": "A GDS designer reported benefits in lab research. The team recommended starting with the pattern and testing where questions should be combined.",
+      "lesson": "Break a demanding process into understandable moments.",
+      "caution": "The post reports practice and qualitative findings, not a controlled conversion increase.",
+      "source": {
+        "title": "One thing per page — Government Digital Service",
+        "url": "https://designnotes.blog.gov.uk/2015/07/03/one-thing-per-page/"
+      }
+    }
+  },
+  {
+    "id": 16,
+    "title": "Stop Breaking the Pattern",
+    "concept": "Predictability and consistency",
+    "subtitle": "Each interaction teaches the next.",
+    "sourceUrl": "https://productdesignpsychology.com/16-stop-breaking-the-pattern/",
+    "lesson": "People learn your interface's patterns. Stable words, positions, and behavior let them act with less checking.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "We call it a collection here, a board there, and a folder in settings.",
+        "caption": "A photo organizer grows.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "Did moving my collection into a board create a second copy?",
+        "caption": "Jo tries to organize an album.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Our different names suggest different things, even though the code treats them alike.",
+        "caption": "A naming audit reveals the mismatch.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "One concept, one name. Then we'll check the action placement too.",
+        "caption": "The team aligns the screens.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Repeated actions build expectations about what will happen next.",
+      "Consistency includes terminology and consequences, as well as colors and layout.",
+      "A warning needs a meaningful relationship to what it warns about. Repetitive noise can teach people to dismiss it."
+    ],
+    "nuance": "Consistency does not mean making different actions look identical. Distinguish meaningful differences, and explain changes when an established pattern must change.",
+    "quiz": {
+      "question": "The same object has three names across your app. What should the team do?",
+      "options": [
+        "Choose one clear name and use it throughout",
+        "Explain every name in onboarding",
+        "Add a different icon for each name"
+      ],
+      "answer": 0,
+      "feedback": [
+        "A stable name removes needless uncertainty.",
+        "People may forget the explanation; the inconsistency remains.",
+        "Different icons would strengthen the impression of different objects."
+      ]
+    },
+    "action": "Compare one repeated action across five screens. Align its name, position, and result wherever the meaning is the same.",
+    "caseStudy": {
+      "title": "Making security prompts meaningful",
+      "company": "Microsoft Windows",
+      "year": "2008",
+      "evidenceLabel": "Company usability findings",
+      "problem": "Microsoft found that frequent Vista UAC prompts were confusing; some people approved them habitually.",
+      "change": "The team tested clearer prompt concepts and planned to reduce duplicated or unnecessary prompts for Windows 7.",
+      "outcome": "Microsoft reported that 83% of participants could explain a new concept's prompt, versus 13% in a Vista lab study.",
+      "lesson": "A repeated signal must communicate a reliable meaning.",
+      "caution": "Company lab findings do not establish overall security outcomes or isolate consistency as the cause.",
+      "source": {
+        "title": "Engineering Windows 7: User Account Control",
+        "url": "https://learn.microsoft.com/en-us/archive/blogs/e7/user-account-control"
+      }
+    }
+  },
+  {
+    "id": 17,
+    "title": "Nobody Remembers Your UI",
+    "concept": "Recognition over recall",
+    "subtitle": "Design for the return visit.",
+    "sourceUrl": "https://productdesignpsychology.com/17-nobody-remembers-your-ui/",
+    "lesson": "People forget routes and labels between visits. Visible choices and useful reminders reduce the need to remember your interface.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "The export shortcut was covered in the welcome tour.",
+        "caption": "A quarterly reporting tool.",
+        "scene": "discuss"
+      },
+      {
+        "speaker": "jo",
+        "text": "That was three months ago. I remember my report, not the shortcut.",
+        "caption": "Jo returns at quarter end.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Could Jo recognize the action if we showed it beside the report?",
+        "caption": "They review the return journey.",
+        "scene": "think"
+      },
+      {
+        "speaker": "jo",
+        "text": "Export PDF. There it is. No memory test required.",
+        "caption": "A visible label does the work.",
+        "scene": "celebrate"
+      }
+    ],
+    "insights": [
+      "Understanding something once does not guarantee remembering it weeks later.",
+      "Recent items, descriptive labels, and visible actions provide clues that an empty search box cannot.",
+      "Test returning users after a gap, not only people who just finished a tutorial."
+    ],
+    "nuance": "Forgetting varies with practice, meaning, and context. Memory research does not give a fixed percentage of interface knowledge every user will lose.",
+    "quiz": {
+      "question": "Occasional users forget how to download a report. Which change best helps them return?",
+      "options": [
+        "Lengthen the first tutorial",
+        "Require a shortcut quiz",
+        "Add a labeled download action to each report"
+      ],
+      "answer": 2,
+      "feedback": [
+        "A longer introduction may still fade.",
+        "Testing memory adds work without making the action easier to find.",
+        "The action can be recognized when it is needed."
+      ]
+    },
+    "action": "Identify one action used only occasionally. Make its name and location discoverable without relying on onboarding.",
+    "caseStudy": {
+      "title": "Revisiting the forgetting curve",
+      "company": "Murre and Dros, University of Amsterdam",
+      "year": "2015",
+      "evidenceLabel": "Published replication",
+      "problem": "Researchers revisited Ebbinghaus's classic finding that learned material becomes harder to retrieve over time.",
+      "change": "One participant learned and relearned lists after delays from 20 minutes to 31 days; the study measured time saved during relearning.",
+      "outcome": "The results resembled Ebbinghaus's original forgetting pattern, with some variation in the curve.",
+      "lesson": "A successful first encounter is not evidence of lasting recall.",
+      "caution": "One participant learning lists cannot predict how quickly a particular interface will be forgotten.",
+      "source": {
+        "title": "Replication and Analysis of Ebbinghaus' Forgetting Curve",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644"
+      }
+    }
+  },
+  {
+    "id": 18,
+    "title": "Design the Last Moment First",
+    "concept": "Peak-end rule",
+    "subtitle": "The finish deserves a design.",
+    "sourceUrl": "https://productdesignpsychology.com/18-design-the-last-moment-first/",
+    "lesson": "Strong moments and endings can weigh heavily in memory. Make success, recovery, and the next step clear.",
+    "story": [
+      {
+        "speaker": "jo",
+        "text": "The ticket booking was smooth. Did payment actually go through?",
+        "caption": "A blank page follows payment.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "The transaction succeeded. The flow is complete.",
+        "caption": "The team checks the server.",
+        "scene": "build"
+      },
+      {
+        "speaker": "maya",
+        "text": "Our system finished. Jo is still worried about the ticket.",
+        "caption": "They inspect the last screen.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let's show the booking reference, ticket download, and what happens next.",
+        "caption": "Success becomes understandable.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "An experience's most intense moment and its ending can shape later judgments disproportionately.",
+      "Look for negative peaks: lost work, unexpected charges, or errors without recovery.",
+      "A good ending confirms the result and leaves people with a useful next step."
+    ],
+    "nuance": "The peak-end rule is a tendency, not a promise that everything else is forgotten. A celebratory screen cannot compensate for harm or an unfinished task.",
+    "quiz": {
+      "question": "A booking succeeds but ends on an empty screen. What is the strongest improvement?",
+      "options": [
+        "Add animation to the first page",
+        "Show confirmation, ticket access, and next steps",
+        "Shorten the loading spinner by one pixel"
+      ],
+      "answer": 1,
+      "feedback": [
+        "The unresolved ending still leaves uncertainty.",
+        "People can verify success and continue with confidence.",
+        "That does not address the missing confirmation."
+      ]
+    },
+    "action": "Walk through a flow's final minute. Check success, cancellation, and failure endings for clarity, recovery, and appropriate tone.",
+    "caseStudy": {
+      "title": "Choosing a longer unpleasant experience",
+      "company": "Kahneman and colleagues",
+      "year": "1993",
+      "evidenceLabel": "Controlled experiment",
+      "problem": "Researchers asked whether the ending of an unpleasant episode influenced which experience people would choose to repeat.",
+      "change": "Participants compared a 60-second cold-water trial with a 90-second trial whose final 30 seconds were slightly warmer.",
+      "outcome": "A significant majority chose to repeat the longer trial with the less unpleasant ending.",
+      "lesson": "Memory of an ending can affect a later choice.",
+      "caution": "This pain experiment does not justify extending discomfort or predict every digital experience.",
+      "source": {
+        "title": "When More Pain Is Preferred to Less: Adding a Better End",
+        "url": "https://journals.sagepub.com/doi/10.1111/j.1467-9280.1993.tb00589.x"
+      }
+    }
+  },
+  {
+    "id": 19,
+    "title": "Fake Progress Is Real Motivation",
+    "concept": "Goal gradient and endowed progress",
+    "subtitle": "Make genuine progress visible.",
+    "sourceUrl": "https://productdesignpsychology.com/19-fake-progress-is-real-motivation/",
+    "lesson": "Visible progress can make a goal feel reachable. Acknowledge work already done and clearly show what remains.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "The course checklist starts empty after registration.",
+        "caption": "A new learning program.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I chose my subject and finished the starter exercise. Did none of that count?",
+        "caption": "Jo sees another blank beginning.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Those were real steps. Let's show them as completed.",
+        "caption": "The team recognizes existing effort.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Two steps done, three left. The remaining steps stay honest.",
+        "caption": "A truthful head start.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "People may put in more effort when a goal feels closer.",
+      "Crediting an initial step can make a task feel underway rather than untouched.",
+      "Progress should point toward something the user values, with the remaining work clearly explained."
+    ],
+    "nuance": "Do not invent completion or conceal remaining effort. A progress display can support motivation, but it cannot make an unwanted task worthwhile.",
+    "quiz": {
+      "question": "A signup already verified an email. How should the setup checklist represent it?",
+      "options": [
+        "Mark email verified as a completed step",
+        "Show 80% complete regardless of work left",
+        "Keep every step empty"
+      ],
+      "answer": 0,
+      "feedback": [
+        "It acknowledges a genuine action and clarifies what remains.",
+        "A misleading number damages trust.",
+        "Ignoring completed work loses useful orientation."
+      ]
+    },
+    "action": "Choose a long flow. Label meaningful milestones, credit completed work, and check that progress matches the effort still required.",
+    "caseStudy": {
+      "title": "Two stamps changed the starting point",
+      "company": "Nunes and Drèze",
+      "year": "2006",
+      "evidenceLabel": "Field experiment",
+      "problem": "Researchers tested whether a loyalty reward felt more attainable when customers appeared to have already started.",
+      "change": "Car-wash customers received either an eight-stamp card or a ten-stamp card with two stamps already credited. Both required eight purchases.",
+      "outcome": "The credited-start condition produced greater completion and faster progress toward the reward.",
+      "lesson": "How you represent the starting point can influence persistence.",
+      "caution": "One loyalty program does not guarantee the same effect in onboarding; artificial advancement raises trust questions.",
+      "source": {
+        "title": "The Endowed Progress Effect: How Artificial Advancement Increases Effort",
+        "url": "https://academic.oup.com/jcr/article-abstract/32/4/504/1787425"
+      }
+    }
+  },
+  {
+    "id": 20,
+    "title": "Layout Speaks Before You Do",
+    "concept": "Gestalt grouping",
+    "subtitle": "Spacing carries meaning.",
+    "sourceUrl": "https://productdesignpsychology.com/20-layout-speaks-before-you-do/",
+    "lesson": "People infer relationships from spacing, alignment, and similarity. Arrange the screen so its visual groups match its meaning.",
+    "story": [
+      {
+        "speaker": "jo",
+        "text": "Is this delivery price for the blue chair or the green one?",
+        "caption": "Two product cards blur together.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "The text says delivery. We included the information.",
+        "caption": "The data is present.",
+        "scene": "build"
+      },
+      {
+        "speaker": "maya",
+        "text": "But the price sits closer to the other chair. The spacing tells a different story.",
+        "caption": "They inspect the groups.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Each chair gets its own price and delivery details, with space between cards.",
+        "caption": "Related information stays together.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Nearby elements often look related. Give separate groups enough separation.",
+      "Matching appearance suggests shared meaning; do not style unrelated actions as if they are equivalent.",
+      "Alignment helps people follow a sequence. Motion can also make elements seem connected."
+    ],
+    "nuance": "Visual grouping must be supported by labels, reading order, and accessible structure. Color or proximity alone will not communicate every relationship to every user.",
+    "quiz": {
+      "question": "People associate a fee with the wrong product. What should you inspect first?",
+      "options": [
+        "The logo's size",
+        "The welcome message",
+        "The fee's proximity to each product"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Brand size does not clarify which fee belongs where.",
+        "An introduction will not repair local grouping.",
+        "Spacing may be creating the wrong relationship before anyone reads."
+      ]
+    },
+    "action": "Hide the text on one screen. Ask which items appear related, then compare that grouping with what the content actually means.",
+    "caseStudy": {
+      "title": "Dots become groups",
+      "company": "Max Wertheimer",
+      "year": "1923",
+      "evidenceLabel": "Foundational perception demonstrations",
+      "problem": "Wertheimer investigated why people perceive organized shapes and groups instead of isolated visual elements.",
+      "change": "He varied dot spacing and arrangements, including rows with alternating short and long gaps.",
+      "outcome": "Closer pairs were readily perceived as groups; alternative groupings were harder to maintain.",
+      "lesson": "Layout can establish relationships without an explanatory sentence.",
+      "caution": "These demonstrations explain perception; they do not measure conversion or accessibility in modern interfaces.",
+      "source": {
+        "title": "Laws of Organization in Perceptual Forms",
+        "url": "https://psychclassics.yorku.ca/Wertheimer/Forms/forms.htm"
+      }
+    }
+  },
+  {
+    "id": 21,
+    "title": "Users Don't Think in Tasks",
+    "concept": "Goals and outcomes",
+    "subtitle": "A finished flow is only a step.",
+    "sourceUrl": "https://productdesignpsychology.com/21-users-dont-think-in-tasks/",
+    "lesson": "Understand the change people want in their lives, then design the steps that help them reach it.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "Everyone can log a practice session in two taps.",
+        "caption": "A music-learning app review.",
+        "scene": "celebrate"
+      },
+      {
+        "speaker": "jo",
+        "text": "Logging is easy. I still don't know how to play this song.",
+        "caption": "The real goal remains distant.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Jo wants to play a favorite song, not build a perfect activity log.",
+        "caption": "They name the desired outcome.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let's connect practice to one playable section and show what to try next.",
+        "caption": "A task serves a larger goal.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "A task is an action, such as saving a plan. A goal explains why that action matters.",
+      "Clear goals help organize effort; control, growing competence, and connection can make progress meaningful.",
+      "Measure whether people achieve the desired result, alongside whether they complete your flow."
+    ],
+    "nuance": "Practical tasks still matter, and some users simply want to finish quickly. Do not invent a grand emotional goal when a concrete need explains the behavior.",
+    "quiz": {
+      "question": "People complete a meal-planning flow but still struggle with dinner. What should you investigate?",
+      "options": [
+        "Whether the logo feels inspiring",
+        "What prevents a planned meal becoming a cooked meal",
+        "How to make the completion badge larger"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That does not explain the missing real-world outcome.",
+        "The gap between the task and the desired result is the useful question.",
+        "A badge celebrates the flow without addressing dinner."
+      ]
+    },
+    "action": "Write one user goal as a real-world result. Check which product steps advance it and which mainly serve your team.",
+    "caseStudy": {
+      "title": "The milkshake's morning job",
+      "company": "Christensen's research network, reported by HBS",
+      "year": "2011 account",
+      "evidenceLabel": "Documented research account",
+      "problem": "A fast-food chain's milkshake improvements based on preferred product attributes had not improved sales.",
+      "change": "A researcher observed purchases, then interviewed customers about the circumstances and purpose of buying a milkshake.",
+      "outcome": "The account identified a commuter need: something filling, manageable with one hand, and engaging during a long drive.",
+      "lesson": "Study the situation and desired outcome behind a purchase.",
+      "caution": "The chain is unnamed, and the account does not provide a controlled sales result for the proposed redesign.",
+      "source": {
+        "title": "Clay Christensen's Milkshake Marketing",
+        "url": "https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing"
+      }
+    }
+  },
+  {
+    "id": 22,
+    "title": "Users Want Now, Not Later",
+    "concept": "Present bias",
+    "subtitle": "Bring the first useful moment closer.",
+    "sourceUrl": "https://productdesignpsychology.com/22-users-want-now-not-later/",
+    "lesson": "Immediate effort can outweigh a promised future benefit. Let people experience something useful before asking for unnecessary commitment.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "First, connect five accounts. Then our planner becomes useful.",
+        "caption": "A travel planner's setup.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I only wanted to see whether this weekend trip is possible.",
+        "caption": "The promise feels far away.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Can we show a useful sample itinerary after just dates and destination?",
+        "caption": "The team moves value earlier.",
+        "scene": "think"
+      },
+      {
+        "speaker": "jo",
+        "text": "Now I see the route. Saving it feels worth the next step.",
+        "caption": "The benefit becomes concrete.",
+        "scene": "celebrate"
+      }
+    ],
+    "insights": [
+      "A future benefit may feel less compelling than a cost paid right now.",
+      "Find the first moment the product helps someone, not merely the moment signup ends.",
+      "Move optional setup later and show an honest preview of what people can achieve."
+    ],
+    "nuance": "Some work genuinely must happen first. Explain necessary requirements and timing; immediate gratification is not always the user's best outcome.",
+    "quiz": {
+      "question": "A tool demands detailed preferences before showing any result. What is a useful experiment?",
+      "options": [
+        "Offer a useful initial result with minimal input",
+        "Promise bigger rewards next year",
+        "Add more welcome screens"
+      ],
+      "answer": 0,
+      "feedback": [
+        "It lets people evaluate value before investing more effort.",
+        "A distant promise leaves the immediate burden intact.",
+        "More introduction delays the first benefit."
+      ]
+    },
+    "action": "Time a new user's journey to their first useful result. Remove or postpone one requirement that is unnecessary for that moment.",
+    "caseStudy": {
+      "title": "Music before a paid commitment",
+      "company": "Spotify",
+      "year": "2018",
+      "evidenceLabel": "Documented product launch",
+      "problem": "Free mobile listeners had limited control over which tracks played within the listening experience.",
+      "change": "Spotify announced fifteen personalized on-demand playlists, letting free users choose tracks within those lists.",
+      "outcome": "The announced design offered immediate personalized listening without requiring a Premium subscription.",
+      "lesson": "Let people experience a meaningful benefit before a larger commitment.",
+      "caution": "This launch announcement does not measure retention or establish that present bias caused subscription growth.",
+      "source": {
+        "title": "Personalized Discovery: All-New Free on Spotify",
+        "url": "https://newsroom.spotify.com/2018-04-24/personalized-discovery-listen-to-music-you-love-with-all-new-free-on-spotify/"
+      }
+    }
+  },
+  {
+    "id": 23,
+    "title": "Your Users Are Lying to You",
+    "concept": "Intention–behavior gap",
+    "subtitle": "A sincere yes is not a forecast.",
+    "sourceUrl": "https://productdesignpsychology.com/23-your-users-are-lying-to-you/",
+    "lesson": "People can sincerely intend to use a product and still not do it. Observe behavior under real constraints.",
+    "story": [
+      {
+        "speaker": "jo",
+        "text": "I'd absolutely journal every night with this.",
+        "caption": "A calm interview.",
+        "scene": "discuss"
+      },
+      {
+        "speaker": "arun",
+        "text": "Great. Daily usage is practically guaranteed.",
+        "caption": "The team trusts the prediction.",
+        "scene": "celebrate"
+      },
+      {
+        "speaker": "jo",
+        "text": "After work I forgot. Then the blank page felt like homework.",
+        "caption": "A week later, reality intervenes.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Let's try a shorter entry during Jo's existing routine and watch what happens.",
+        "caption": "The team tests actual use.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Intentions form under different conditions from action: fatigue, interruptions, and old routines can intervene.",
+      "People may describe an ideal version of themselves, especially when they want to seem helpful or capable.",
+      "Ask about recent attempts and obstacles, then use trials or prototypes to check what people actually do."
+    ],
+    "nuance": "The title is provocative: inconsistency does not imply dishonesty. Interviews still explain needs and context; they should be combined with behavioral evidence.",
+    "quiz": {
+      "question": "Interviewees promise to use a study app daily. What is the strongest next evidence?",
+      "options": [
+        "More enthusiastic promises",
+        "A poll asking if studying matters",
+        "A short trial tracking return use with consent"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Confidence in a prediction does not make it behavior.",
+        "Valuing a goal does not ensure following a routine.",
+        "A trial tests the promise against daily life."
+      ]
+    },
+    "action": "Take one future-tense claim from research. Design a small, consensual test of the corresponding real behavior.",
+    "caseStudy": {
+      "title": "Changing intention changed behavior less",
+      "company": "Webb and Sheeran",
+      "year": "2006",
+      "evidenceLabel": "Meta-analysis of experiments",
+      "problem": "Researchers asked whether strengthening people's intentions would produce corresponding changes in their actions.",
+      "change": "They synthesized 47 experimental tests that changed intentions and measured later behavior.",
+      "outcome": "On average, the change in intention was larger than the change in behavior.",
+      "lesson": "Treat stated motivation as a useful signal, then check follow-through.",
+      "caution": "The studies covered varied behaviors; their average is not a conversion forecast for your product.",
+      "source": {
+        "title": "Does changing behavioral intentions engender behavior change?",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16536643/"
+      }
+    }
+  },
+  {
+    "id": 24,
+    "title": "Users React, Then Rationalize",
+    "concept": "Affective primacy",
+    "subtitle": "Notice the feeling before the explanation.",
+    "sourceUrl": "https://productdesignpsychology.com/24-users-react-then-rationalize/",
+    "lesson": "A quick emotional reaction can shape later judgments. Investigate how an interaction feels as well as whether it works.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "Our assistant pops up whenever it spots a possible mistake.",
+        "caption": "A writing tool offers help.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "Please stop watching every sentence I type.",
+        "caption": "The interruption feels uncomfortable.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "The suggestion may be useful, but its arrival makes Jo feel judged.",
+        "caption": "The team examines timing and tone.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "We'll make help easy to request and test a quieter invitation.",
+        "caption": "Support gains a gentler entrance.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "People can feel attracted, irritated, or uneasy before they can explain the reaction.",
+      "Tone, timing, and interruptions influence the experience alongside visual appearance.",
+      "Ask about the first feeling and where it started, then compare that account with observed use."
+    ],
+    "nuance": "Emotion and thought interact. Not every judgment is a later rationalization, and a pause or facial expression cannot tell you someone's feelings without asking.",
+    "quiz": {
+      "question": "A helpful reminder makes users feel judged. What should you do?",
+      "options": [
+        "Explain why they should appreciate it",
+        "Investigate its timing, tone, and control",
+        "Add more reminders"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Defending the feature does not investigate the reaction.",
+        "Those details can change how help is experienced.",
+        "More interruption may amplify the problem."
+      ]
+    },
+    "action": "Show one sensitive interaction to a new user. Ask how it feels and what triggered that feeling before discussing features.",
+    "caseStudy": {
+      "title": "Liking without recognizing",
+      "company": "Kunst-Wilson and Zajonc",
+      "year": "1980",
+      "evidenceLabel": "Controlled experiment",
+      "problem": "Researchers investigated whether preference required conscious recognition of a previously seen shape.",
+      "change": "Participants briefly saw irregular shapes, then made recognition and preference judgments about old and new shapes.",
+      "outcome": "Previously exposed shapes were preferred even though recognition performance was near chance.",
+      "lesson": "A preference can form without an accurate conscious account of familiarity.",
+      "caution": "Brief shape exposure does not prove all product judgments precede thought or that repeated interruptions build liking.",
+      "source": {
+        "title": "Affective discrimination of stimuli that cannot be recognized",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7352271/"
+      }
+    }
+  },
+  {
+    "id": 25,
+    "title": "Users Will Hate Your New Design",
+    "concept": "Loss aversion and reactance",
+    "subtitle": "A redesign has a switching cost.",
+    "sourceUrl": "https://productdesignpsychology.com/25-users-will-hate-your-new-design/",
+    "lesson": "Existing users judge changes against familiar routines. Account for lost speed, confidence, and control when introducing a redesign.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "The new calendar has fewer menus. Everyone should prefer it.",
+        "caption": "A cleaner redesign launches.",
+        "scene": "celebrate"
+      },
+      {
+        "speaker": "jo",
+        "text": "My weekly booking shortcut disappeared. This now takes me longer.",
+        "caption": "A familiar route is gone.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "We counted fewer menus, but missed the routine Jo relied on.",
+        "caption": "The team audits the losses.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let's restore the shortcut and test the transition with experienced users.",
+        "caption": "Migration becomes part of design.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "People compare a redesign with something they already know, not with a blank slate.",
+      "Removing familiar behavior can feel like a loss; forced changes can also reduce a sense of control.",
+      "Explain changes, preserve valuable shortcuts, and use staged transitions where practical."
+    ],
+    "nuance": "Complaints can reveal genuine regressions, not simply resistance. Familiarity can also mask flaws, so compare task performance and user outcomes over time.",
+    "quiz": {
+      "question": "Regular users dislike a redesign that moved a daily shortcut. What should you examine first?",
+      "options": [
+        "What their familiar workflow now costs",
+        "Whether they appreciate your visual style",
+        "How soon complaints can be closed"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Lost speed or capability is a concrete design cost.",
+        "Preference for the new appearance does not resolve workflow loss.",
+        "Closing feedback leaves the cause unexplored."
+      ]
+    },
+    "action": "List three routines experienced users perform quickly. For each proposed change, record the relearning cost and the user benefit.",
+    "caseStudy": {
+      "title": "A redesign followed by a usage decline",
+      "company": "Snapchat",
+      "year": "2018",
+      "evidenceLabel": "Company-reported outcome",
+      "problem": "Snapchat introduced a major redesign that changed how people navigated friend and publisher content.",
+      "change": "The rollout changed an established experience; Snap later reported quarterly usage figures after the change.",
+      "outcome": "Average daily active users fell from 191 million in Q1 to 188 million in Q2 2018.",
+      "lesson": "Monitor real use when changing established routines, alongside reactions and usability.",
+      "caution": "The earnings figures alone cannot isolate the redesign's effect or prove loss aversion caused the decline.",
+      "source": {
+        "title": "Snap Inc. Reports Second Quarter 2018 Results",
+        "url": "https://investor.snap.com/news/news-details/2018/Snap-Inc-Reports-Second-Quarter-2018-Results/default.aspx"
+      }
+    }
+  },
+  {
+    "id": 26,
+    "title": "Your Design Doesn't Translate",
+    "concept": "Culture and learned expectations",
+    "subtitle": "Test meaning in context.",
+    "sourceUrl": "https://productdesignpsychology.com/26-your-design-doesnt-translate/",
+    "lesson": "People bring different learned expectations to a screen. Local research should guide structure, trust cues, language, and interaction.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "We translated the words. The new market is ready.",
+        "caption": "A local services marketplace expands.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "Where are the seller details? I can't tell who I'm booking.",
+        "caption": "The sparse page leaves unanswered questions.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Translation didn't tell us what information people need to feel confident here.",
+        "caption": "The team questions its defaults.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let's test booking with local participants and include the context they need.",
+        "caption": "Research shapes the local experience.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "What feels familiar or complete depends partly on prior experience and local conventions.",
+      "Localization includes information, formats, imagery, and trust cues as well as translated words.",
+      "Recruit people from the intended context instead of assuming one research sample represents everyone."
+    ],
+    "nuance": "National averages do not describe every individual. Culture overlaps with language, age, accessibility, expertise, and situation; avoid designing from stereotypes.",
+    "quiz": {
+      "question": "A translated service feels incomplete to local users. What is the best response?",
+      "options": [
+        "Assume the translation team failed",
+        "Copy every local competitor",
+        "Research which information and conventions people expect"
+      ],
+      "answer": 2,
+      "feedback": [
+        "The missing context may go beyond wording.",
+        "Copying cannot explain which choices meet your users' needs.",
+        "Local evidence can guide meaningful changes without stereotyping."
+      ]
+    },
+    "action": "Ask participants in your target context what seems missing or unclear on a key screen. Follow up with a realistic task.",
+    "caseStudy": {
+      "title": "The background mattered differently",
+      "company": "Masuda and Nisbett",
+      "year": "2001",
+      "evidenceLabel": "Cross-cultural experiments",
+      "problem": "Researchers studied whether Japanese and American participants attended differently to objects and their surrounding context.",
+      "change": "Participants described underwater scenes and later recognized objects in original or changed backgrounds; a second study used wildlife photographs.",
+      "outcome": "Japanese participants mentioned more contextual relationships, and their recognition was more affected by background changes.",
+      "lesson": "Check which contextual information your audience uses when interpreting a screen.",
+      "caution": "Group differences in these samples do not establish national design preferences or prescribe a particular page density.",
+      "source": {
+        "title": "Attending holistically versus analytically",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11708567/"
+      }
+    }
+  },
+  {
+    "id": 27,
+    "title": "Old Habits Beat Better Products",
+    "concept": "Habit loops and switching costs",
+    "subtitle": "Your competitor may be a routine.",
+    "sourceUrl": "https://productdesignpsychology.com/27-old-habits-beat-better-products/",
+    "lesson": "A useful new product still competes with familiar cues and routines. Make one repeated job easier to move.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "Our inventory app is faster than Jo's spreadsheet.",
+        "caption": "A persuasive demo.",
+        "scene": "celebrate"
+      },
+      {
+        "speaker": "jo",
+        "text": "It looks good. But every Monday I still open the old stock sheet.",
+        "caption": "The existing routine wins.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "That bookmark, those columns, and the Monday review already fit together.",
+        "caption": "They observe the real work.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "We'll import the sheet and start with the Monday stock check.",
+        "caption": "One routine gets a practical bridge.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "A familiar context can trigger an action without a fresh product comparison.",
+      "Existing data, teammates, shortcuts, and learned routines all add to switching costs.",
+      "Watch when the old behavior happens. Help users transfer one useful recurring job before asking for a total migration."
+    ],
+    "nuance": "Keeping an old tool can be a sensible choice. Habits and ownership matter, but compatibility, price, and team coordination may matter more.",
+    "quiz": {
+      "question": "Users like a new inventory tool but return to spreadsheets. What should you study?",
+      "options": [
+        "Which existing cue and routine bring them back",
+        "How to make the feature list longer",
+        "Whether the new logo is memorable"
+      ],
+      "answer": 0,
+      "feedback": [
+        "It reveals the recurring moment the new tool needs to fit.",
+        "More capabilities may increase the learning burden.",
+        "A memorable brand does not replace a working routine."
+      ]
+    },
+    "action": "Observe one repeat task in the old tool. Map its trigger, action, and payoff, then design the smallest useful bridge.",
+    "caseStudy": {
+      "title": "Popcorn followed the setting",
+      "company": "Neal, Wood, Wu, and Kurlander",
+      "year": "2011",
+      "evidenceLabel": "Behavioral experiments",
+      "problem": "Researchers tested whether habitual popcorn eating would persist when popcorn tasted stale.",
+      "change": "Participants received fresh or week-old popcorn at a cinema or in a meeting room; another experiment changed the hand used to eat.",
+      "outcome": "Habitual cinema eaters ate similar amounts of fresh and stale popcorn there. Changing context or using the other hand reduced that pattern.",
+      "lesson": "A familiar setting can sustain behavior even when its reward weakens.",
+      "caution": "Eating experiments illustrate habit mechanisms; they do not measure adoption of a competing software product.",
+      "source": {
+        "title": "Habit Makes Bad Food Too Easy To Swallow — USC",
+        "url": "https://today.usc.edu/habit-makes-bad-food-too-easy-to-swallow/"
+      }
+    }
+  }
+]

@@ -1,0 +1,912 @@
+[
+  {
+    "id": 2,
+    "title": "You Ruin Your Own Designs",
+    "concept": "Impostor feelings",
+    "subtitle": "Doubt can quietly edit your best ideas.",
+    "sourceUrl": "https://productdesignpsychology.com/02-you-ruin-your-own-designs/",
+    "lesson": "Fear of looking incapable can make you reject a useful idea before anyone has tested it.",
+    "story": [
+      {
+        "speaker": "maya",
+        "text": "I made a shorter booking flow, but it probably looks too ambitious. Let’s keep the old one.",
+        "caption": "A promising draft stays hidden.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I keep entering the same details. Could this remember them?",
+        "caption": "The old flow still creates work.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "That is exactly what your draft solves. What evidence says it will fail?",
+        "caption": "Arun asks about the decision.",
+        "scene": "think"
+      },
+      {
+        "speaker": "maya",
+        "text": "None yet. I’m worried about the review. Let’s test the draft with Jo.",
+        "caption": "Doubt becomes a testable question.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Separate a practical constraint from a fear of being judged.",
+      "Keep promising alternatives visible long enough to evaluate them.",
+      "Treat a failed experiment as information about the idea, not a verdict on your ability."
+    ],
+    "nuance": "A bold idea can still be wrong. Confidence and caution both need evidence; feeling uncertain does not mean you have an impostor problem.",
+    "quiz": {
+      "question": "Maya hides a new flow because she fears looking inexperienced. What should the team do?",
+      "options": [
+        "Ship it to boost her confidence",
+        "Test its riskiest assumption",
+        "Discard it before the review"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Confidence does not establish usefulness.",
+        "A small test replaces imagined judgment with evidence.",
+        "That lets fear decide before the idea is evaluated."
+      ]
+    },
+    "action": "Find one discarded idea. Write the evidence against it and the fear attached to it in separate sentences.",
+    "caseStudy": {
+      "title": "When fear of failure accompanies impostor feelings",
+      "company": "Noskeau, Santos and Wang",
+      "year": "2021",
+      "evidenceLabel": "Observational study",
+      "problem": "Researchers examined how beliefs about ability, fear of failure, work goals and impostor feelings were related.",
+      "change": "They surveyed 201 working adults from several sectors in the United Kingdom, Ireland and United States.",
+      "outcome": "Fixed beliefs about ability were associated with impostor feelings; fear of failure and avoiding displays of inability helped explain the statistical relationship.",
+      "lesson": "Notice whether protecting your reputation is replacing the goal of learning.",
+      "caution": "A one-time survey shows associations; it does not prove that a mindset intervention improves product design.",
+      "source": {
+        "title": "Connecting the Dots Between Mindset and Impostor Phenomenon",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8636168/"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "title": "Design for Your Ego",
+    "concept": "Cognitive dissonance",
+    "subtitle": "Feedback can feel like a judgment of you.",
+    "sourceUrl": "https://productdesignpsychology.com/03-design-for-your-ego/",
+    "lesson": "When your design becomes part of your identity, evidence that it fails can feel like a personal threat.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "I spent days making this expense dashboard. It is definitely clear.",
+        "caption": "A review begins with certainty.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I cannot tell whether this total includes unpaid bills.",
+        "caption": "Jo finds an important ambiguity.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "Maybe you just need more time with it.",
+        "caption": "A defense arrives before a question.",
+        "scene": "discuss"
+      },
+      {
+        "speaker": "maya",
+        "text": "Let’s record the confusion first. We can improve this screen without judging who made it.",
+        "caption": "The team separates work from worth.",
+        "scene": "think"
+      }
+    ],
+    "insights": [
+      "Cognitive dissonance is discomfort when beliefs or actions conflict.",
+      "A design problem does not establish that its creator lacks ability.",
+      "Before defending a decision, describe the evidence that challenges it."
+    ],
+    "nuance": "Feedback can be mistaken or poorly gathered. Evaluate its quality consistently, including when it supports your preferred design.",
+    "quiz": {
+      "question": "A participant cannot interpret your dashboard. Which response helps you learn?",
+      "options": [
+        "Ask what they expected the total to mean",
+        "Explain how much work the chart took",
+        "Assume they ignored the instructions"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Their expectation can reveal the mismatch.",
+        "Effort does not answer the usability problem.",
+        "That dismisses evidence before checking it."
+      ]
+    },
+    "action": "During the next review, write your first defensive reaction privately. Then ask one question about the user’s difficulty.",
+    "caseStudy": {
+      "title": "The boring-task experiment",
+      "company": "Leon Festinger and James Carlsmith",
+      "year": "1959",
+      "evidenceLabel": "Controlled experiment",
+      "problem": "Researchers studied whether publicly describing a dull experience positively could change private attitudes.",
+      "change": "After repetitive tasks, participants received either $1 or $20 to tell another person the tasks were enjoyable; a control group did not do this.",
+      "outcome": "The $1 group later rated the tasks as more enjoyable than the $20 group and control group, consistent with dissonance reduction.",
+      "lesson": "People can adjust judgments to make earlier behavior easier to justify.",
+      "caution": "This laboratory study did not test design critiques or establish the motives of any particular designer.",
+      "source": {
+        "title": "Cognitive Consequences of Forced Compliance",
+        "url": "https://psychclassics.yorku.ca/Festinger/"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "title": "Your Mind Lies to You",
+    "concept": "Familiarity and false understanding",
+    "subtitle": "Easy for you can still be unclear to others.",
+    "sourceUrl": "https://productdesignpsychology.com/04-your-mind-lies-to-you/",
+    "lesson": "Repeated exposure makes your own screen easier to understand, which can disguise gaps that a new user must solve.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "These three symbols make the file-sharing settings obvious.",
+        "caption": "Arun knows every icon by heart.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "Does the chain symbol copy a link or make my file public?",
+        "caption": "Jo sees several possible meanings.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Explain each setting without using your memory of how we built it.",
+        "caption": "The explanation reveals missing information.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "I was filling in the meaning. Let’s add clear labels and test again.",
+        "caption": "The interface gets the missing context.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Processing fluency means something feels easier to mentally process; ease is not proof of quality.",
+      "Feeling that you understand a system can exceed your ability to explain it.",
+      "Fresh observers reveal gaps your familiarity can conceal."
+    ],
+    "nuance": "Familiarity is useful for learning. The risk is treating your own practiced performance as evidence about a first-time experience.",
+    "quiz": {
+      "question": "Your team finishes a flow instantly, but new users pause. What is the strongest next check?",
+      "options": [
+        "Ask the team to vote on clarity",
+        "Show users a complete demo first",
+        "Watch a new user attempt a realistic task"
+      ],
+      "answer": 2,
+      "feedback": [
+        "The same shared context may influence every vote.",
+        "A demo supplies knowledge the screen may be missing.",
+        "Unaided use exposes what the interface actually communicates."
+      ]
+    },
+    "action": "Explain one screen aloud: its purpose, first action and likely result. Mark every detail you know that the screen does not show.",
+    "caseStudy": {
+      "title": "Explaining a zipper reveals a knowledge gap",
+      "company": "Leonid Rozenblit and Frank Keil",
+      "year": "2002",
+      "evidenceLabel": "Research study",
+      "problem": "People can feel they understand familiar mechanisms more deeply than they actually do.",
+      "change": "Participants rated their understanding of devices, including zippers and toilets, and then attempted detailed explanations and reassessed their knowledge.",
+      "outcome": "Attempting explanations exposed gaps and reduced reported understanding, illustrating an illusion of explanatory depth.",
+      "lesson": "An explicit explanation can uncover assumptions that a feeling of familiarity hides.",
+      "caution": "Explaining everyday mechanisms differs from using an interface; apply the idea as a check, not a usability score.",
+      "source": {
+        "title": "The Misunderstood Limits of Folk Science",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901/"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "title": "Taste Isn't Talent",
+    "concept": "Taste and mere exposure",
+    "subtitle": "Broaden your references; question growing familiarity.",
+    "sourceUrl": "https://productdesignpsychology.com/05-taste-isnt-talent/",
+    "lesson": "Broad comparison can develop judgment, while repeatedly viewing one design can make you like it without improving it.",
+    "story": [
+      {
+        "speaker": "maya",
+        "text": "This poster layout looked strange Monday. Now I love it.",
+        "caption": "The draft has not changed.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I saw the decoration first. Where is the event date?",
+        "caption": "A fresh viewer misses the message.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "Did the layout improve, or did we get used to it?",
+        "caption": "The team pauses its vote.",
+        "scene": "think"
+      },
+      {
+        "speaker": "maya",
+        "text": "Let’s compare three very different posters and test which communicates the date.",
+        "caption": "Taste meets an actual purpose.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Repeated exposure can change liking even when the object stays the same.",
+      "Train judgment by comparing varied examples and explaining what each accomplishes.",
+      "Assess visual appeal alongside clarity and the intended audience."
+    ],
+    "nuance": "Familiarity and novelty can both help. Neither copying familiar work nor maximizing originality automatically produces good design.",
+    "quiz": {
+      "question": "You like an unchanged layout more after a week. What does that establish?",
+      "options": [
+        "It is easier for everyone to use",
+        "Your preference changed; the design still needs evaluation",
+        "The original layout was objectively poor"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Your exposure is different from a new visitor’s.",
+        "Liking can change without a change in quality.",
+        "A changing preference does not prove the earlier version was poor."
+      ]
+    },
+    "action": "Compare your design with three varied examples serving the same purpose. Describe the tradeoffs using observable details.",
+    "caseStudy": {
+      "title": "Familiar and new can both be appealing",
+      "company": "Hekkert, Snelders and van Wieringen",
+      "year": "2003",
+      "evidenceLabel": "Three research studies",
+      "problem": "Researchers examined how a product’s novelty and typicality relate to aesthetic preference.",
+      "change": "Three studies assessed consumer-product designs, including an analysis of whether observers’ expertise changed the relationships.",
+      "outcome": "Novelty and typicality each helped explain preference when the influence of the other was accounted for. Preferred designs combined both qualities.",
+      "lesson": "Judge how a design balances recognizable structure with useful difference.",
+      "caution": "These studies concern aesthetic preferences; they do not show that a preferred design is easier to use.",
+      "source": {
+        "title": "Most Advanced, Yet Acceptable: Typicality and Novelty in Industrial Design",
+        "url": "https://research.vu.nl/en/publications/most-advanced-yet-acceptable-typicality-and-novelty-as-joint-pred/"
+      }
+    }
+  },
+  {
+    "id": 6,
+    "title": "Creativity Isn't Magic",
+    "concept": "Divergent thinking",
+    "subtitle": "Make something you can learn from.",
+    "sourceUrl": "https://productdesignpsychology.com/06-creativity-isnt-magic/",
+    "lesson": "Creative work develops through producing possibilities, getting feedback and combining what you learn.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "I’m waiting for a brilliant way to help neighbors share tools.",
+        "caption": "The whiteboard is still empty.",
+        "scene": "think"
+      },
+      {
+        "speaker": "maya",
+        "text": "Draw three rough possibilities: a map, a request board and a pickup calendar.",
+        "caption": "The team makes ideas tangible.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "The map helps me find a drill. The calendar helps me borrow it.",
+        "caption": "Jo tries paper versions.",
+        "scene": "test"
+      },
+      {
+        "speaker": "arun",
+        "text": "We can combine those. Making drafts gave us something useful to discover.",
+        "caption": "A direction emerges from the work.",
+        "scene": "celebrate"
+      }
+    ],
+    "insights": [
+      "Divergent thinking opens up possibilities; convergent thinking selects among them.",
+      "Rough drafts make assumptions visible and give feedback something concrete to address.",
+      "Experiences beyond your own field provide more material to combine."
+    ],
+    "nuance": "Practice supports creativity but does not guarantee a breakthrough. Breaks and reflection can help after you have engaged with the problem.",
+    "quiz": {
+      "question": "The team has discussed an idea for days without making anything. What helps next?",
+      "options": [
+        "Build several rough versions and compare them",
+        "Wait until everyone has the same perfect idea",
+        "Polish the presentation title"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Concrete alternatives create useful questions and feedback.",
+        "Waiting for certainty can prevent learning.",
+        "Presentation polish does not explore the product idea."
+      ]
+    },
+    "action": "Spend 20 minutes creating three rough solutions to one problem. For each, write what it makes easier and what it makes harder.",
+    "caseStudy": {
+      "title": "A shopping cart becomes a shared experiment",
+      "company": "IDEO",
+      "year": "1999",
+      "evidenceLabel": "Company account",
+      "problem": "ABC Nightline asked IDEO to demonstrate its innovation process by rethinking the shopping cart.",
+      "change": "A multidisciplinary team researched shopping, brainstormed, built prototypes and gathered user feedback.",
+      "outcome": "IDEO reports moving from an idea to a working appearance model in four days, including removable baskets and a different wheel arrangement.",
+      "lesson": "Observation and rough prototypes can generate and refine ideas together.",
+      "caution": "This was a process demonstration and prototype, not evidence of commercial adoption or superiority over every existing cart.",
+      "source": {
+        "title": "IDEO: Reimagining the Shopping Cart",
+        "url": "https://www.ideo.com/journal/reimagining-the-shopping-cart"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "title": "Deadlines Make You Dumb",
+    "concept": "Pressure and narrowed attention",
+    "subtitle": "Urgency can crowd out useful questions.",
+    "sourceUrl": "https://productdesignpsychology.com/07-deadlines-make-you-dumb/",
+    "lesson": "Under heavy pressure, teams may focus on immediate relief and give too little attention to alternatives or unresolved risks.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "The demo is tomorrow. Let’s skip testing changes to delivery addresses.",
+        "caption": "A deadline dominates the meeting.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I changed my address, but the confirmation still shows the old one.",
+        "caption": "A consequential mismatch appears.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "What do we need to check this, and how long will that take?",
+        "caption": "The concern becomes a concrete task.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "We can test the saved order now and reduce the demo scope if needed.",
+        "caption": "The team makes room for evidence.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Pressure can make the quickest answer feel more convincing than it deserves.",
+      "Protect time to investigate specific concerns instead of debating urgency in the abstract.",
+      "Reducing distractions and scope can preserve attention when a deadline cannot move."
+    ],
+    "nuance": "There is no universal ideal stress level. Task difficulty, control, support and interruptions matter; a deadline does not automatically ruin judgment.",
+    "quiz": {
+      "question": "A late test reveals a possible data-loss bug. What is the best first response?",
+      "options": [
+        "Ignore it because the date is fixed",
+        "Reassure everyone that stress improves performance",
+        "Estimate and perform the check needed to understand it"
+      ],
+      "answer": 2,
+      "feedback": [
+        "A deadline does not remove the consequence.",
+        "Pressure is not a guarantee of better thinking.",
+        "A concrete investigation gives the team evidence for the release decision."
+      ]
+    },
+    "action": "List one unresolved concern before your next release. Assign an owner, a concrete check and time to discuss its result.",
+    "caseStudy": {
+      "title": "Busy days can feel more creative than they are",
+      "company": "Teresa Amabile and colleagues, Harvard Business School",
+      "year": "2002",
+      "evidenceLabel": "Workplace diary research",
+      "problem": "Employees and managers held conflicting beliefs about whether time pressure helps creativity.",
+      "change": "Researchers collected daily reports from 238 people on 26 project teams at seven companies across three industries.",
+      "outcome": "Amabile reported less evidence of creative thinking on time-pressured days even though participants felt more creative. Protected focus and meaningful work appeared important.",
+      "lesson": "Do not use the feeling of productive urgency as your only measure of good thinking.",
+      "caution": "This workplace research does not establish one ideal deadline or pressure level for every team.",
+      "source": {
+        "title": "Time Pressure and Creativity: Why Time Is Not on Your Side",
+        "url": "https://www.library.hbs.edu/working-knowledge/time-pressure-and-creativity-why-time-is-not-on-your-side"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "title": "Love at First Sketch",
+    "concept": "Design fixation",
+    "subtitle": "A dozen variations can still be one idea.",
+    "sourceUrl": "https://productdesignpsychology.com/08-love-at-first-sketch/",
+    "lesson": "An early example or sketch can anchor later work so strongly that you explore only small variations of it.",
+    "story": [
+      {
+        "speaker": "maya",
+        "text": "I drew twelve layouts for the neighborhood noticeboard.",
+        "caption": "The wall is full of sketches.",
+        "scene": "build"
+      },
+      {
+        "speaker": "arun",
+        "text": "They all assume everyone browses a long feed.",
+        "caption": "One hidden assumption repeats.",
+        "scene": "think"
+      },
+      {
+        "speaker": "jo",
+        "text": "I just want to know if my street is affected today.",
+        "caption": "Jo describes a different starting point.",
+        "scene": "discuss"
+      },
+      {
+        "speaker": "maya",
+        "text": "I’ll sketch an address lookup and a daily alert before choosing a direction.",
+        "caption": "New concepts challenge the first draft.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Changes to color or placement may leave the core concept untouched.",
+      "Examples can constrain thinking even when you know their weaknesses.",
+      "Name an early assumption and explore a solution that reverses it."
+    ],
+    "nuance": "An early idea can be excellent. The goal is to compare meaningful alternatives before committing, not to reject the first idea automatically.",
+    "quiz": {
+      "question": "All your booking sketches begin with a calendar. Which option tests a genuinely different assumption?",
+      "options": [
+        "Use a different calendar color",
+        "Start with the user’s preferred time and find matches",
+        "Move the calendar to the right"
+      ],
+      "answer": 1,
+      "feedback": [
+        "This changes appearance while keeping the same starting point.",
+        "This changes how the user begins the task.",
+        "This preserves the same interaction concept."
+      ]
+    },
+    "action": "Write the assumption shared by your current sketches. Make one new sketch in which that assumption is false.",
+    "caseStudy": {
+      "title": "Example solutions constrain engineering ideas",
+      "company": "David Jansson and Steven Smith",
+      "year": "1991",
+      "evidenceLabel": "Design experiments",
+      "problem": "The researchers asked whether exposure to existing ideas could limit conceptual design.",
+      "change": "They compared design work produced with and without example solutions in a series of engineering design experiments.",
+      "outcome": "The experiments found design fixation: example features persisted in later concepts, narrowing the range of proposed solutions.",
+      "lesson": "Use references thoughtfully and create alternatives that challenge their assumptions.",
+      "caution": "These experiments establish a risk of fixation, not that every example or first sketch harms creativity.",
+      "source": {
+        "title": "Design Fixation — Jansson and Smith",
+        "url": "https://www.sciencedirect.com/science/article/pii/0142694X9190003F"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "title": "Your Knowledge Is the Problem",
+    "concept": "Curse of knowledge",
+    "subtitle": "You cannot simply forget what you already know.",
+    "sourceUrl": "https://productdesignpsychology.com/09-your-knowledge-is-the-problem/",
+    "lesson": "Knowing a system makes it difficult to predict what someone without that knowledge will understand.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "The import error says “schema mismatch.” That tells people what to fix.",
+        "caption": "The message uses team vocabulary.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I have a spreadsheet. What is a schema, and which part should I change?",
+        "caption": "Jo knows the task, not the system.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "We know the required columns. The message never tells Jo what they are.",
+        "caption": "Expert context fills a missing step.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let’s name the missing column and show a sample file.",
+        "caption": "The error now supports recovery.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Experts can supply missing context without noticing that they are doing it.",
+      "Familiar terminology may be unfamiliar to capable people in another domain.",
+      "Watch someone from the intended audience use the product without coaching."
+    ],
+    "nuance": "Beginner-friendly does not mean removing every specialist feature. Match explanations and support to the audience’s actual knowledge.",
+    "quiz": {
+      "question": "Your engineering team understands an error message. How should you check whether customers will?",
+      "options": [
+        "Ask customers to explain the message and try recovering",
+        "Replace every technical term with an emoji",
+        "Read it aloud to the same team"
+      ],
+      "answer": 0,
+      "feedback": [
+        "This tests understanding and the next action in context.",
+        "An unfamiliar symbol can create another knowledge gap.",
+        "The team still shares the background knowledge."
+      ]
+    },
+    "action": "Choose one error message. Ask a new user what happened, what they should do next and what they expect that action to accomplish.",
+    "caseStudy": {
+      "title": "More information can distort predictions",
+      "company": "Camerer, Loewenstein and Weber",
+      "year": "1989",
+      "evidenceLabel": "Economic experiments",
+      "problem": "Researchers tested whether better-informed participants could reproduce the judgments of people with less information.",
+      "change": "They compared judgments in individual and market experiments involving differences in available information.",
+      "outcome": "Informed participants had difficulty ignoring their private information. Market forces reduced the measured curse of knowledge by about half but did not eliminate it.",
+      "lesson": "Predicting a beginner’s view is difficult once you possess extra context.",
+      "caution": "The study concerned economic judgments; the interface lesson is an application, not a directly measured product outcome.",
+      "source": {
+        "title": "The Curse of Knowledge in Economic Settings: An Experimental Analysis",
+        "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/261651?mobileUi=0"
+      }
+    }
+  },
+  {
+    "id": 10,
+    "title": "You Are Not Listening",
+    "concept": "Confirmation bias",
+    "subtitle": "Decide what could change your mind.",
+    "sourceUrl": "https://productdesignpsychology.com/10-you-are-not-listening/",
+    "lesson": "Confirmation bias makes supporting feedback easier to notice and conflicting feedback easier to dismiss.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "One person loved our new playlist builder. That proves the idea works.",
+        "caption": "The team reviews interview notes.",
+        "scene": "celebrate"
+      },
+      {
+        "speaker": "maya",
+        "text": "Three people could not finish building a playlist. Where are those observations?",
+        "caption": "The positive quote has taken over.",
+        "scene": "think"
+      },
+      {
+        "speaker": "jo",
+        "text": "I liked the preview, but I could not save the songs I chose.",
+        "caption": "Praise and difficulty can coexist.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let’s record both. Before the next test, we’ll define what would make us change the flow.",
+        "caption": "The test gets a clear purpose.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Look for evidence that could challenge your explanation, not only confirm it.",
+      "Set decision criteria before testing so enthusiasm cannot quietly move the goalposts.",
+      "Keep observations separate from interpretations during research synthesis."
+    ],
+    "nuance": "A contradictory result is not automatically decisive. Consider evidence quality, audience and frequency with the same standards for every finding.",
+    "quiz": {
+      "question": "You believe a new search filter saves time. Which test is most informative?",
+      "options": [
+        "Ask whether the filter looks useful",
+        "Collect quotes from people who already like it",
+        "Compare task performance and define a failure condition beforehand"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Perceived usefulness does not establish actual time savings.",
+        "Selecting fans filters out important contrary evidence.",
+        "This tests the claimed benefit and makes revision possible."
+      ]
+    },
+    "action": "Before your next study, write: “We will reconsider this direction if…” Finish it with an observable result.",
+    "caseStudy": {
+      "title": "Searching for the rule behind 2, 4, 6",
+      "company": "Peter Wason",
+      "year": "1960",
+      "evidenceLabel": "Controlled reasoning task",
+      "problem": "Participants had to discover a rule governing number sequences by proposing examples and receiving feedback.",
+      "change": "The task allowed people to test both sequences consistent with their guesses and sequences that could challenge them.",
+      "outcome": "Only six of 29 participants reached the correct rule without first announcing an incorrect conclusion. Repeated errors were linked to inadequate hypothesis testing.",
+      "lesson": "A useful test must be capable of showing that your current explanation is wrong.",
+      "caution": "A small artificial reasoning task does not predict a particular team’s behavior or business success.",
+      "source": {
+        "title": "On the Failure to Eliminate Hypotheses in a Conceptual Task",
+        "url": "https://journals.sagepub.com/doi/10.1080/17470216008416717"
+      }
+    }
+  },
+  {
+    "id": 11,
+    "title": "Pass the Vibe Check First",
+    "concept": "Rapid first impressions",
+    "subtitle": "The first glance already communicates.",
+    "sourceUrl": "https://productdesignpsychology.com/11-pass-the-vibe-check-first/",
+    "lesson": "People form quick visual impressions that can influence whether they keep exploring a product.",
+    "story": [
+      {
+        "speaker": "maya",
+        "text": "The repair service works. We can tidy its homepage later.",
+        "caption": "The page has mismatched text and images.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "Is this a real local business? I cannot tell who will arrive.",
+        "caption": "Jo hesitates before making contact.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "The first screen is already answering questions about credibility.",
+        "caption": "Functionality has not had a chance yet.",
+        "scene": "think"
+      },
+      {
+        "speaker": "maya",
+        "text": "Let’s show clear services, genuine photos and contact details, then test that first impression.",
+        "caption": "The visual introduction becomes more informative.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "People can form visual preferences before they carefully read a page.",
+      "A useful first screen communicates purpose and fits the expectations of its audience.",
+      "Test initial impressions separately from whether users can complete tasks."
+    ],
+    "nuance": "Attractive does not mean trustworthy or usable. First impressions can change, and visual polish should support accurate information.",
+    "quiz": {
+      "question": "After five seconds, people cannot tell what your service does. What should you investigate first?",
+      "options": [
+        "Whether the opening screen communicates purpose clearly",
+        "Whether the footer animation is exciting",
+        "Whether users remember every feature"
+      ],
+      "answer": 0,
+      "feedback": [
+        "The initial hierarchy and wording should explain why the page exists.",
+        "Animation may distract from the missing message.",
+        "A brief first impression is not a feature-memory exam."
+      ]
+    },
+    "action": "Show a key screen for five seconds, hide it, and ask what the product does and what made it seem credible or questionable.",
+    "caseStudy": {
+      "title": "Fifty milliseconds was enough for visual ratings",
+      "company": "Gitte Lindgaard and colleagues",
+      "year": "2006",
+      "evidenceLabel": "Three research studies",
+      "problem": "Researchers investigated how quickly people form opinions about webpage appearance.",
+      "change": "Participants rated homepage visual appeal after short exposures; one study compared 50-millisecond and 500-millisecond presentations.",
+      "outcome": "Ratings at the two exposure lengths were highly correlated, showing that visual appeal judgments could form very quickly.",
+      "lesson": "Evaluate what your first screen communicates before asking people to explore it deeply.",
+      "caution": "The study measured visual appeal, not purchase decisions, actual trustworthiness or a universal deadline for keeping visitors.",
+      "source": {
+        "title": "Attention Web Designers: You Have 50 Milliseconds to Make a Good First Impression",
+        "url": "https://www.makinggood.ac.nz/media/1265/lindegaardetal_2006_attention.pdf"
+      }
+    }
+  },
+  {
+    "id": 12,
+    "title": "Your Design Is Rigged",
+    "concept": "Defaults and framing",
+    "subtitle": "The starting state already guides the choice.",
+    "sourceUrl": "https://productdesignpsychology.com/12-your-design-is-rigged/",
+    "lesson": "Presets, emphasis and wording shape choices by making some outcomes feel easier or more normal than others.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "I preselected daily promotional emails to simplify sign-up.",
+        "caption": "A checkbox starts selected.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I clicked continue. I did not realize I was asking for daily offers.",
+        "caption": "The default becomes an unwanted outcome.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "What happens when someone accepts the starting state? Does that help them?",
+        "caption": "The team examines its influence.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let’s explain the email choice clearly and let people select the frequency they want.",
+        "caption": "The choice becomes understandable.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "Users may interpret a preset as a recommendation.",
+      "Equivalent information can produce different reactions when framed differently.",
+      "Make meaningful choices clear and easy to change; assess whose interests a default serves."
+    ],
+    "nuance": "Defaults can reduce unnecessary work. Their suitability depends on the decision, likely user needs and the consequences of accepting them.",
+    "quiz": {
+      "question": "A checkout preselects a paid add-on. What is the most useful review question?",
+      "options": [
+        "Does the selection increase revenue?",
+        "Will people understand and want the outcome if they change nothing?",
+        "Can we make the checkbox less noticeable?"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Revenue alone does not establish that the default serves customers.",
+        "This checks comprehension, preference and consequence together.",
+        "Hiding the setting makes an unwanted choice harder to notice."
+      ]
+    },
+    "action": "Continue through your sign-up without changing any defaults. List every consequence and check that it is clear and appropriate.",
+    "caseStudy": {
+      "title": "Changing the starting option changes stated consent",
+      "company": "Eric Johnson and Daniel Goldstein",
+      "year": "2003",
+      "evidenceLabel": "Online experiment",
+      "problem": "The researchers studied whether the starting donation status influenced people’s decisions.",
+      "change": "In an online experiment, 161 respondents faced a hypothetical organ-donation choice with an opt-in default, an opt-out default or no default.",
+      "outcome": "Consent was 42% with opt-in, 82% with opt-out and 79% with a neutral choice. Changing the preset required only a click.",
+      "lesson": "Even a low-effort choice can be strongly influenced by its starting state.",
+      "caution": "These are hypothetical consent choices, not actual transplant rates; real donation systems involve many other factors.",
+      "source": {
+        "title": "Do Defaults Save Lives?",
+        "url": "https://www.dangoldstein.com/papers/DefaultsScience.pdf"
+      }
+    }
+  },
+  {
+    "id": 13,
+    "title": "Stop Hiding What's Clickable",
+    "concept": "Affordances and signifiers",
+    "subtitle": "Make available actions recognizable.",
+    "sourceUrl": "https://productdesignpsychology.com/13-stop-hiding-whats-clickable/",
+    "lesson": "An affordance is a possible action; a signifier is the clue that helps someone discover that action.",
+    "story": [
+      {
+        "speaker": "maya",
+        "text": "I removed the outlines. The travel page feels beautifully quiet.",
+        "caption": "Actions now resemble ordinary text.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "Where can I change the travel dates? I thought that line was a heading.",
+        "caption": "The action exists but goes unnoticed.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "arun",
+        "text": "The date editor still works. We removed the clue that says it is interactive.",
+        "caption": "The team identifies the missing signal.",
+        "scene": "think"
+      },
+      {
+        "speaker": "maya",
+        "text": "Let’s restore a visible control and watch someone find it without hints.",
+        "caption": "Clarity becomes part of the style.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "An action can exist even when people cannot discover it.",
+      "Labels, boundaries, underlines and contrast can distinguish controls from static content.",
+      "Watch for both missed actions and decorative elements mistaken for controls."
+    ],
+    "nuance": "A flat style can work with clear cues. Hesitation may also reflect unclear language or task understanding, so investigate before diagnosing a missing signifier.",
+    "quiz": {
+      "question": "Users read a link as ordinary text. What is the best first improvement?",
+      "options": [
+        "Add a longer onboarding tour",
+        "Tell testers where to click",
+        "Give the link a recognizable treatment and retest"
+      ],
+      "answer": 2,
+      "feedback": [
+        "A tour adds effort without fixing the cue where it is needed.",
+        "Coaching hides the discoverability problem.",
+        "The action becomes easier to identify in context."
+      ]
+    },
+    "action": "Ask a new user to identify what they can click on one screen. Compare their predictions with the real controls.",
+    "caseStudy": {
+      "title": "Clear click cues reduce searching",
+      "company": "Nielsen Norman Group",
+      "year": "2017",
+      "evidenceLabel": "Eyetracking experiment",
+      "problem": "Researchers examined whether weak visual clues made interactive elements harder to locate.",
+      "change": "Seventy-one participants saw versions of nine webpages that differed in the strength of their clickability cues and located a target control.",
+      "outcome": "Weak-cue versions required 22% more search time and 25% more eye fixations on average in these targeted tasks.",
+      "lesson": "Removing visual clues can increase the effort required to find an action.",
+      "caution": "The measurements concern locating controls on individual pages, not a 22% slowdown for every complete website task.",
+      "source": {
+        "title": "Flat UI Elements Attract Less Attention and Cause Uncertainty",
+        "url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/"
+      }
+    }
+  },
+  {
+    "id": 14,
+    "title": "Intuitive Design Is a Lie",
+    "concept": "Schemas and familiarity",
+    "subtitle": "Familiar to whom?",
+    "sourceUrl": "https://productdesignpsychology.com/14-intuitive-design-is-a-lie/",
+    "lesson": "A design often feels intuitive because it matches patterns someone has already learned.",
+    "story": [
+      {
+        "speaker": "arun",
+        "text": "Everyone knows our swipe gesture opens the project tools.",
+        "caption": "The team uses the gesture daily.",
+        "scene": "build"
+      },
+      {
+        "speaker": "jo",
+        "text": "I swiped to go back and suddenly opened something else.",
+        "caption": "A familiar gesture suggests another result.",
+        "scene": "puzzled"
+      },
+      {
+        "speaker": "maya",
+        "text": "Jo brings patterns from other apps. Which one are we expecting people to know?",
+        "caption": "Different experience creates different expectations.",
+        "scene": "think"
+      },
+      {
+        "speaker": "arun",
+        "text": "Let’s add a labeled tools control and test the gesture with our audience.",
+        "caption": "The design makes its assumptions visible.",
+        "scene": "test"
+      }
+    ],
+    "insights": [
+      "A schema is a learned pattern that helps organize new information.",
+      "Familiar patterns can reduce the effort needed to interpret an interface.",
+      "Ask which experiences your audience brings before calling an interaction intuitive."
+    ],
+    "nuance": "New patterns are possible when their benefits justify learning. Provide cues and feedback; do not assume every user has learned the same conventions.",
+    "quiz": {
+      "question": "Designers recognize an icon, but new users miss it. What should guide the decision?",
+      "options": [
+        "The intended audience’s recognition and task performance",
+        "The number of designers who prefer it",
+        "How little space the icon occupies"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Usability depends on the people actually using the product.",
+        "Professional familiarity may not match audience experience.",
+        "Compactness alone does not establish discoverability."
+      ]
+    },
+    "action": "Choose one icon or gesture. Ask three intended users what it means before they try it; compare their predictions with its actual behavior.",
+    "caseStudy": {
+      "title": "Hidden menus were used less often",
+      "company": "Nielsen Norman Group and WhatUsersDo",
+      "year": "2016",
+      "evidenceLabel": "Comparative usability study",
+      "problem": "Researchers examined hidden, visible and partly visible navigation on real websites.",
+      "change": "179 participants performed tasks on six sites using desktop computers and smartphones; mobile comparisons covered hidden and partly visible navigation.",
+      "outcome": "On desktop, hidden navigation was used in 27% of cases, compared with 48% for visible and 50% for partly visible navigation. Hidden navigation also made tasks harder.",
+      "lesson": "An icon familiar to designers does not guarantee that people will find or use what it hides.",
+      "caution": "The study compared live sites and navigation visibility; it did not isolate icon recognition as the sole cause.",
+      "source": {
+        "title": "Hamburger Menus and Hidden Navigation Hurt UX Metrics",
+        "url": "https://www.nngroup.com/articles/hamburger-menus/"
+      }
+    }
+  }
+]

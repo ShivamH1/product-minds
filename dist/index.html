@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dce6e7">
+  <meta name="description" content="A comic field guide to product design psychology. Explore 40 visual lessons, try real design decisions, and learn from sourced case studies.">
+  <title>Product Minds — A comic field guide</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='9' width='52' height='48' rx='8' fill='%23397d7b'/%3E%3Cpath d='M14 19q9-4 18 2q9-6 18-2v27q-9-4-18 2q-9-6-18-2z' fill='%23fffaf0'/%3E%3Cpath d='M32 21v27' stroke='%23243543' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preload" href="./assets/characters.png" as="image">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#book">Skip to the book</a>
+  <header class="site-header">
+    <button class="brand" id="home-button" aria-label="Product Minds, return to book cover"><span class="brand-symbol" aria-hidden="true">pm<span>✦</span></span><span>Product Minds<small>A comic field guide</small></span></button>
+    <nav class="header-actions" aria-label="Book navigation">
+      <button class="text-button" id="contents-button"><span data-icon="contents"></span><span>Contents</span></button>
+      <button class="text-button" id="saved-button" aria-label="Open bookmarks"><span data-icon="bookmark"></span><span class="desktop-label">Bookmarks</span><span class="saved-count" id="saved-count">0</span></button>
+      <button class="icon-button" id="about-button" aria-label="About this book"><span data-icon="info"></span></button>
+    </nav>
+  </header>
+  <main id="main">
+    <div id="reader-toolbar" class="reader-toolbar" hidden>
+      <button class="chapter-label" id="chapter-picker" aria-label="Choose a chapter"><span id="part-label"></span><span id="chapter-label"></span><span data-icon="chevron-down"></span></button>
+      <div class="reading-tools"><span id="chapter-read-status"></span><button id="bookmark-button" class="icon-button" aria-label="Bookmark chapter" aria-pressed="false"><span data-icon="bookmark"></span></button></div>
+    </div>
+    <div class="book-stage">
+      <div class="book" id="book" tabindex="-1" aria-label="Product Minds book">
+        <div class="loading-page"><span class="loading-book" aria-hidden="true">▤</span><p>Opening your book…</p></div>
+      </div>
+    </div>
+    <div id="reader-controls" class="reader-controls" hidden>
+      <button class="page-nav" id="previous-button"><span data-icon="arrow-left"></span><span>Previous</span></button>
+      <div class="page-position"><div id="page-steps" class="page-steps"></div><span id="page-position"></span></div>
+      <button class="page-nav" id="next-button"><span id="next-label">Next pages</span><span data-icon="arrow-right"></span></button>
+    </div>
+    <div class="book-footer"><span id="progress-label">40 chapters. One new way to see your work.</span><span class="keyboard-hint">Use <kbd>←</kbd> <kbd>→</kbd> to turn pages</span><button class="quiet-button" id="credits-button">About & sources</button></div>
+  </main>
+  <dialog id="contents-dialog" class="contents-dialog" aria-labelledby="contents-heading">
+    <div class="dialog-heading"><div><p class="eyebrow">Find your next idea</p><h2 id="contents-heading">Inside the book</h2></div><button class="icon-button" data-close="contents-dialog" aria-label="Close contents"><span data-icon="close"></span></button></div>
+    <label class="search-box"><span data-icon="search"></span><input id="chapter-search" type="search" placeholder="Search chapters, ideas or case studies…" aria-label="Search chapters"></label>
+    <div class="contents-filters"><label class="part-select">Part <select id="part-select"><option value="0">All four parts</option value="1">1. The designer's mind</option><option value="2">2. Minding the design</option><option value="3">3. The user's mind</option><option value="4">4. The organization's mind</option></select></label><label class="saved-filter"><input type="checkbox" id="saved-filter"> Bookmarks only</label></div>
+    <p class="search-status" id="search-status" role="status"></p><div id="chapter-list" class="chapter-list"></div>
+  </dialog>
+  <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-heading">
+    <div class="dialog-heading"><h2 id="about-heading">A little context</h2><button class="icon-button" data-close="about-dialog" aria-label="Close about"><span data-icon="close"></span></button></div>
+    <p>This is an original, illustrated learning companion to <a href="https://productdesignpsychology.com/" target="_blank" rel="noopener noreferrer">Product Design Psychology by Wouter de Bres</a>.</p>
+    <p>Each of the 40 chapters has a fictional comic, a plain-language explanation, a decision to try, and a real example with a source. Original stories and applications are written for this companion. Some case studies are experiments; others are company accounts or reported examples. Their limits are stated alongside them.</p>
+    <p>Arun builds things. Maya asks useful questions. Jo tries the product with fresh eyes. Their dialogue is fictional. Illustrations were made with AI image generation.</p>
+    <p>Your place, answers and bookmarks are saved in this browser. Nothing is sent to an account. Use the original chapter links for the author's full discussion and references.</p>
+    <div class="about-note">Read at your pace. There is no score to chase.</div>
+  </dialog>
+  <dialog id="art-dialog" class="art-dialog" aria-labelledby="art-heading"><div class="dialog-heading"><h2 id="art-heading">The original Chapter 1 comic</h2><button class="icon-button" data-close="art-dialog" aria-label="Close original comic"><span data-icon="close"></span></button></div><div class="original-pages"><img src="./assets/original-comic-1.png" alt="Original comic page 1: Arun assumes everyone uses shortcuts, then learns to separate observation from assumption." loading="lazy"><img src="./assets/original-comic-2.png" alt="Original comic page 2: False consensus, the 1977 study, Color, and why awareness alone does not remove bias." loading="lazy"><img src="./assets/original-comic-3.png" alt="Original comic page 3: Test a visible Add button, observe new users, and revise your assumptions." loading="lazy"></div></dialog>
+  <div class="sr-only" id="announcer" role="status" aria-live="polite"></div>
+  <div class="toast" id="toast" role="status"></div>
+  <noscript><p class="noscript">This book needs JavaScript for page turns and saved progress. You can still read the <a href="https://productdesignpsychology.com/">original book here</a>.</p></noscript>
+</body>
+</html>

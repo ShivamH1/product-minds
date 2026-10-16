@@ -1,0 +1,42 @@
+[
+  {
+    "id":1,
+    "title":"Nobody Thinks Like You",
+    "concept":"False consensus",
+    "subtitle":"What feels obvious to you may be a puzzle to someone else.",
+    "sourceUrl":"https://productdesignpsychology.com/01-nobody-thinks-like-you/",
+    "lesson":"We often assume other people share our preferences. That can make a design feel proven before anyone else has tried it.",
+    "story":[
+      {"speaker":"arun","text":"I removed the buttons. Everyone uses keyboard shortcuts!","caption":"Arun builds a task app.","scene":"build"},
+      {"speaker":"jo","text":"I just want to add a task. Where do I click?","caption":"Jo tries it for the first time.","scene":"puzzled"},
+      {"speaker":"maya","text":"You know the shortcut because you built it. What has Jo actually seen?","caption":"The team spots its assumption.","scene":"think"},
+      {"speaker":"arun","text":"Let's try a visible Add button and watch what happens. We can keep the shortcut too.","caption":"A test replaces a guess.","scene":"test"}
+    ],
+    "insights":[
+      "Your own experience is easy to remember, so your mind uses it to guess what other people will prefer.",
+      "When someone acts differently, we may blame their ability instead of questioning our design. Separate what happened from your explanation.",
+      "Years of experience and knowing this bias exists do not remove it. Observe people who are new to your product.",
+      "Ask whose preference a decision serves. Instinct built from repeated user observations is stronger than personal taste alone."
+    ],
+    "nuance":"Different behaviour does not automatically mean your design is wrong. It gives you something to investigate. One person's success or failure is a clue, not a universal rule.",
+    "quiz":{
+      "question":"Jo cannot find Add. What is the most useful next step?",
+      "options":["Tell Jo to learn the shortcuts.","Test a visible Add button with new users.","Exclude Jo because the team understood it."],
+      "answer":1,
+      "feedback":["Teaching the shortcut hides the discovery problem. First learn whether people can find the action unaided.","Yes. This tests the design assumption using observable behaviour. Keep useful shortcuts while checking whether a visible action helps.","The team already knows the product. Excluding someone for struggling can discard the very evidence you need."]
+    },
+    "action":"Pick one label or control. Write why you expect users to understand it. Watch a relevant new user try it without a walkthrough.",
+    "caseStudy":{
+      "title":"Color worked better in the team's world",
+      "company":"Color photo app",
+      "year":"2011",
+      "evidenceLabel":"Founder interview",
+      "problem":"Color needed people nearby to use the app together. At launch, many people arrived alone and found little to do. The team's exciting social experience did not appear for them.",
+      "change":"Founder Bill Nguyen described the failed launch and a revised direction using Facebook connections. The team planned a smaller preview with 100 testers instead of another immediate mass release.",
+      "outcome":"The interview documents a change in product direction and testing approach. It does not show that the new approach solved adoption or made the business successful.",
+      "lesson":"Test the experience people actually encounter, including an empty network, rather than relying on how the product feels inside your team.",
+      "caution":"This illustrates a gap between assumptions and real use; it cannot prove that false consensus alone caused Color's problems.",
+      "source":{"title":"Fast Company: interview with Color founder Bill Nguyen","url":"https://www.fastcompany.com/1781783/humbled-colors-bill-nguyen-friends-facebook"}
+    }
+  }
+]

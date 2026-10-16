@@ -1,0 +1,392 @@
+[
+  {
+    "id": 28,
+    "title": "More Options Make Users Quit",
+    "concept": "Feature fatigue and choice overload",
+    "subtitle": "Every extra choice asks for more work.",
+    "sourceUrl": "https://productdesignpsychology.com/28-more-options-make-users-quit/",
+    "lesson": "Extra capabilities can attract buyers while making everyday decisions harder. Reveal complexity when people need it.",
+    "story": [
+      {"speaker":"arun","text":"Our photo exporter now supports eighteen settings. That should cover everyone!","caption":"A new export window opens.","scene":"build"},
+      {"speaker":"jo","text":"I just need a photo for my application. Which combination should I choose?","caption":"Jo pauses before the first export.","scene":"puzzled"},
+      {"speaker":"maya","text":"Could a useful preset handle that job, with extra controls available when needed?","caption":"Maya counts the required decisions.","scene":"think"},
+      {"speaker":"arun","text":"Let's test an application-photo preset and an Advanced settings link.","caption":"The first choice becomes smaller.","scene":"test"}
+    ],
+    "insights": ["A long feature list can look valuable before purchase but become work during use.","Useful defaults remove unnecessary decisions. Advanced settings can remain available without occupying the main path.","Hick's law concerns decision time under specific conditions; it is not a rule to delete every large menu."],
+    "nuance": "Choice overload depends on the task, organization, and people's knowledge. Experts may benefit from many options; test how easily they find the right one.",
+    "quiz": {"question":"New users struggle with twelve export controls. What should you test first?","options":["Hide all controls permanently","Offer a task-based preset with optional advanced controls","Add a thirteenth setting"],"answer":1,"feedback":["Some users need those capabilities.","A preset reduces early decisions while preserving useful depth.","Another choice does not address the observed confusion."]},
+    "action":"Count the decisions in one common task. Test a sensible default for one decision users rarely need to make.",
+    "caseStudy": {
+      "title":"A jam display that attracted fewer people but more buyers",
+      "company":"Iyengar and Lepper at Draeger's supermarket",
+      "year":"2000",
+      "evidenceLabel":"Field experiment",
+      "problem":"Researchers asked whether a bigger selection would encourage shoppers to buy jam.",
+      "change":"A tasting booth alternated between six and twenty-four jam varieties. Researchers tracked stops and subsequent purchases using coupons.",
+      "outcome":"The larger display attracted more visitors. Among those who stopped, about 30% bought after the small display, compared with about 3% after the large display.",
+      "lesson":"Attracting attention and helping someone choose are different outcomes.",
+      "caution":"One store and product category; this does not establish an ideal menu size for software.",
+      "source":{"title":"Iyengar and Lepper: When Choice Is Demotivating","url":"https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20%26%20Lepper%20(2000).pdf"}
+    }
+  },
+  {
+    "id":29,
+    "title":"Users Will Ignore You",
+    "concept":"Limited attention and selective attention",
+    "subtitle":"Being visible does not guarantee being noticed.",
+    "sourceUrl":"https://productdesignpsychology.com/29-users-will-ignore-you/",
+    "lesson":"People filter information to protect limited attention. Make messages relevant to their current goal and worth the interruption.",
+    "story":[
+      {"speaker":"arun","text":"The delivery app has a bright banner announcing our new rewards program.","caption":"A promotion fills the top of the screen.","scene":"build"},
+      {"speaker":"jo","text":"I'm outside in the rain. Where is my parcel?","caption":"Jo scans for a delivery update.","scene":"puzzled"},
+      {"speaker":"maya","text":"Jo needs arrival information now. Our announcement is competing with that task.","caption":"The team watches the recording.","scene":"think"},
+      {"speaker":"arun","text":"We'll prioritize tracking and offer rewards information after delivery, without blocking anything.","caption":"Timing becomes part of the design.","scene":"test"}
+    ],
+    "insights":["Users arrive with competing responsibilities. A screen rarely receives their full attention.","People may skip useful content when it resembles advertising or sits beside it.","Before interrupting, identify the user's likely activity and explain why this message matters now."],
+    "nuance":"Some alerts deserve immediate attention. Distinguish urgent, actionable information from promotion, and let people control optional interruptions.",
+    "quiz":{"question":"People miss a promotion during parcel tracking. What is the most useful response?","options":["Make it flash","Repeat it on every screen","Check whether its timing serves the user's goal"],"answer":2,"feedback":["Motion can add distraction without relevance.","Repetition can teach people to ignore you.","Attention is easier to earn when information helps the current task."]},
+    "action":"Review one notification. State the user's likely task, its urgency, and the action it enables. Remove or delay it if none is clear.",
+    "caseStudy":{
+      "title":"People read the article and skipped the ads",
+      "company":"Nielsen Norman Group",
+      "year":"2018",
+      "evidenceLabel":"Eyetracking research",
+      "problem":"Researchers examined whether people still ignored advertising across modern web layouts.",
+      "change":"In one task, twenty-six participants used an Apartment Therapy page to find a way to remove a jar label. Researchers tracked their gaze.",
+      "outcome":"Participants read the article but devoted little, if any, visual attention to advertisements in the top banner and right column.",
+      "lesson":"Prominent placement does not guarantee attention when people are pursuing a different goal.",
+      "caution":"Gaze patterns show visual attention in these tasks, not every user's motivation or all possible banner designs.",
+      "source":{"title":"NN/g: Banner Blindness Revisited","url":"https://www.nngroup.com/articles/banner-blindness-old-and-new-findings/"}
+    }
+  },
+  {
+    "id":30,
+    "title":"Your Design Made Them Quit",
+    "concept":"Helplessness and perceived control",
+    "subtitle":"A failure needs a usable next step.",
+    "sourceUrl":"https://productdesignpsychology.com/30-your-design-made-them-quit/",
+    "lesson":"Repeated dead ends can undermine willingness to continue. Preserve progress and give people a concrete recovery action.",
+    "story":[
+      {"speaker":"jo","text":"My scholarship application failed again. I can't tell whether anything was saved.","caption":"The third attempt ends in an error.","scene":"puzzled"},
+      {"speaker":"arun","text":"The message says to try later. We expected people to return.","caption":"The team inspects the failure state.","scene":"build"},
+      {"speaker":"maya","text":"They need a path forward: saved answers, a specific explanation, and a working way to recover.","caption":"An apology alone cannot restore control.","scene":"think"},
+      {"speaker":"jo","text":"Now I can see my saved draft and retry just the attachment.","caption":"Jo tests a recoverable failure.","scene":"test"}
+    ],
+    "insights":["Abandonment does not automatically mean low motivation. Check what the product made impossible.","Preserve completed work, identify the failed step, and offer a meaningful next action.","Test errors and timeouts as carefully as successful flows."],
+    "nuance":"Helplessness research does not diagnose individual users. Later neuroscience revised the original account; the practical lesson is to support effective control, not label people.",
+    "quiz":{"question":"A document upload fails after a long application. Which response best supports recovery?","options":["Keep answers and let users retry the attachment","Clear the form for a fresh start","Show only 'Something went wrong'"],"answer":0,"feedback":["Preserved work and a targeted retry give the user control.","Restarting adds effort and uncertainty.","An unexplained failure leaves no usable next step."]},
+    "action":"Trigger a failure in your main flow. Check that progress survives and a user can explain exactly what to do next.",
+    "caseStudy":{
+      "title":"HealthCare.gov's broken enrollment path",
+      "company":"CMS and the U.S. Government Accountability Office",
+      "year":"2013–2015",
+      "evidenceLabel":"Government audit",
+      "problem":"At launch, consumers encountered widespread performance problems creating accounts and enrolling in health plans.",
+      "change":"CMS increased capacity, required additional software quality reviews, and contracted for completion and improvement of key systems.",
+      "outcome":"GAO reported that performance issues were significantly reduced after these actions, while weaknesses in requirements, testing, and oversight remained.",
+      "lesson":"A needed service still fails people when its core steps do not work reliably.",
+      "caution":"The audit documents system failures and repairs; it did not measure learned helplessness or prove why individual users abandoned enrollment.",
+      "source":{"title":"GAO: Healthcare.gov development and deployment review","url":"https://www.gao.gov/products/gao-15-238"}
+    }
+  },
+  {
+    "id":31,
+    "title":"You Ship What Your Boss Likes",
+    "concept":"Authority bias",
+    "subtitle":"A job title is not evidence.",
+    "sourceUrl":"https://productdesignpsychology.com/31-you-ship-what-your-boss-likes/",
+    "lesson":"Rank can make an opinion feel more reliable. Ask for the reasoning and make disagreement safe.",
+    "story":[
+      {"speaker":"arun","text":"The director likes the animated dashboard. I suppose that settles the review.","caption":"A senior preference enters the discussion.","scene":"discuss"},
+      {"speaker":"maya","text":"Our tests showed people missed the account balance. Did the director have new information?","caption":"Maya brings the observation back.","scene":"think"},
+      {"speaker":"jo","text":"I need to check my balance quickly. The moving cards keep pulling my eyes away.","caption":"The user goal remains concrete.","scene":"puzzled"},
+      {"speaker":"arun","text":"I'll document the tradeoff and ask what constraint is driving the preference.","caption":"The team seeks a reason it can assess.","scene":"test"}
+    ],
+    "insights":["A leader may know important constraints. Make those constraints explicit so others can evaluate the decision.","People may soften objections when disagreement feels socially expensive.","Discuss evidence and reasoning before treating confidence or seniority as a deciding factor."],
+    "nuance":"Leadership and expertise can improve decisions. Authority bias concerns giving rank more weight than the supporting reasons deserve.",
+    "quiz":{"question":"A director rejects a tested layout without explanation. What should the team do first?","options":["Ignore all leadership feedback","Ask what evidence or constraint explains the objection","Immediately replace the layout"],"answer":1,"feedback":["The director may have relevant information.","A clear reason can be considered alongside user evidence.","Changing first lets rank substitute for reasoning."]},
+    "action":"In your next review, ask for the reason behind one preference and record it alongside the user evidence.",
+    "caseStudy":{
+      "title":"When teams feel safe enough to learn",
+      "company":"Amy Edmondson",
+      "year":"1999",
+      "evidenceLabel":"Field study",
+      "problem":"Edmondson investigated why some workplace teams engage more in learning behaviors such as discussing mistakes and seeking feedback.",
+      "change":"A study of fifty-one manufacturing teams measured psychological safety, learning behavior, and performance using multiple methods.",
+      "outcome":"Psychological safety was associated with learning behavior. The study also examined how learning connected safety and performance.",
+      "lesson":"Useful disagreement needs an environment where speaking up does not feel personally dangerous.",
+      "caution":"This observational study supports an association; it does not isolate authority bias or prove a particular meeting technique works.",
+      "source":{"title":"Edmondson: Psychological Safety and Learning Behavior in Work Teams","url":"https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf"}
+    }
+  },
+  {
+    "id":32,
+    "title":"Good Design Dies in Meetings",
+    "concept":"Conformity and group polarization",
+    "subtitle":"Agreement can hide missing information.",
+    "sourceUrl":"https://productdesignpsychology.com/32-good-design-dies-in-meetings/",
+    "lesson":"Discussion can change what people are willing to say. Capture independent reactions before the group settles on a view.",
+    "story":[
+      {"speaker":"arun","text":"Everyone sounded happy with the new booking calendar. Shall we approve it?","caption":"A smooth meeting seems decisive.","scene":"discuss"},
+      {"speaker":"maya","text":"I worried about the date labels, but after three positive comments I softened my concern.","caption":"A private conversation reveals a missing objection.","scene":"think"},
+      {"speaker":"jo","text":"I booked Tuesday by mistake. I thought that column meant Thursday.","caption":"A test reveals a concrete problem.","scene":"puzzled"},
+      {"speaker":"arun","text":"Next review, we'll write reactions independently first and keep unresolved concerns in the notes.","caption":"The process protects useful disagreement.","scene":"test"}
+    ],
+    "insights":["People can align their public answers with peers even without a powerful person directing them.","Group discussion can strengthen an initial leaning without adding better evidence.","Independent notes and recorded objections preserve information that a smooth conversation may erase."],
+    "nuance":"Agreement can be well supported. Check how the group reached it, what evidence changed minds, and which uncertainties remain.",
+    "quiz":{"question":"A review quickly becomes unanimous. How can the next review better preserve independent judgments?","options":["Ask the most confident person first","Skip all discussion","Collect private reactions before discussion"],"answer":2,"feedback":["An early confident opinion can steer later responses.","Discussion can still reveal valuable reasoning.","Private first reactions give the group information before social pressure reshapes it."]},
+    "action":"Start your next critique with two quiet minutes of individual notes. Discuss differences and record one unresolved objection.",
+    "caseStudy":{
+      "title":"The group that chose the wrong line",
+      "company":"Solomon Asch",
+      "year":"1951–1952",
+      "evidenceLabel":"Laboratory experiments",
+      "problem":"Asch studied whether a unanimous group could influence judgments about visibly different line lengths.",
+      "change":"Participants answered aloud after other group members, who had been instructed to give the same incorrect answers on selected trials.",
+      "outcome":"About one-third of critical judgments followed the incorrect majority. Errors were virtually absent in the comparison condition, while many participants also resisted pressure.",
+      "lesson":"Public agreement can reflect pressure from the group as well as independent assessment.",
+      "caution":"A simple laboratory task is different from a design review. The finding does not mean every consensus is mistaken.",
+      "source":{"title":"Asch: Group Pressure and the Modification of Judgments","url":"https://gwern.net/doc/psychology/1952-asch.pdf"}
+    }
+  },
+  {
+    "id":33,
+    "title":"A Redesign Won't Save You",
+    "concept":"Planning fallacy and not-invented-here bias",
+    "subtitle":"A clean sketch still has to meet reality.",
+    "sourceUrl":"https://productdesignpsychology.com/33-a-redesign-wont-save-you/",
+    "lesson":"A replacement looks simple before it meets real constraints. Compare specific repairs and rebuilds using evidence and realistic costs.",
+    "story":[
+      {"speaker":"arun","text":"This library catalog is messy. We could rebuild the whole thing in six weeks.","caption":"A clean mockup makes a persuasive promise.","scene":"build"},
+      {"speaker":"jo","text":"Will my saved reading lists and accessibility settings still work?","caption":"Existing users bring existing needs.","scene":"puzzled"},
+      {"speaker":"maya","text":"Let's list the actual failures and check what earlier migrations required.","caption":"The team adds missing constraints.","scene":"think"},
+      {"speaker":"arun","text":"Search is the biggest problem. We'll test a focused repair before committing to the rebuild.","caption":"A concrete problem sets the first step.","scene":"test"}
+    ],
+    "insights":["Accumulated shortcuts create UX debt, but a new interface alone does not remove the causes.","Teams can underestimate future work while judging inherited solutions unfairly.","Compare a rebuild with targeted improvements, including migration, unusual cases, and existing user habits."],
+    "nuance":"Some systems need substantial replacement. Support that decision with specific problems, shared causes, realistic estimates, and a safe transition plan.",
+    "quiz":{"question":"A team proposes a complete redesign because the product feels dated. What should come first?","options":["Identify concrete user problems and compare repair options","Choose a new visual style","Promise a launch date immediately"],"answer":0,"feedback":["Specific problems let the team judge whether a rebuild is necessary.","Style does not establish what is failing.","A date without understanding the work invites unrealistic planning."]},
+    "action":"List three evidenced problems a proposed redesign would solve. Compare the smallest useful repair with the replacement, including transition costs.",
+    "caseStudy":{
+      "title":"Plans improved when the past entered the estimate",
+      "company":"Buehler, Griffin, and Ross",
+      "year":"1994",
+      "evidenceLabel":"Experimental research",
+      "problem":"Researchers investigated why people underestimated completion times for academic and everyday tasks.",
+      "change":"Across studies they compared predicted and actual completion times. One experiment instructed participants to connect relevant past experiences with their predictions.",
+      "outcome":"Predictions were generally too optimistic. In the experiment explicitly linking past experience to estimates, the researchers reported that the optimistic bias was eliminated.",
+      "lesson":"Estimate a redesign using comparable completed work as well as the attractive plan in front of you.",
+      "caution":"These were personal tasks, not software rebuilds; the study does not prescribe a universal project buffer.",
+      "source":{"title":"Buehler, Griffin, and Ross: Exploring the Planning Fallacy","url":"https://www.researchgate.net/profile/Dale-Griffin-4/publication/232558487_Exploring_the_Planning_Fallacy_Why_People_Underestimate_Their_Task_Completion_Times/links/00b4951e69bd280c66000000/Exploring-the-Planning-Fallacy-Why-People-Underestimate-Their-Task-Completion-Times.pdf"}
+    }
+  },
+  {
+    "id":34,
+    "title":"The Metric Is Not the User",
+    "concept":"Goodhart's law and metric distortion",
+    "subtitle":"A rising number can hide a worsening experience.",
+    "sourceUrl":"https://productdesignpsychology.com/34-the-metric-is-not-the-user/",
+    "lesson":"A metric is a partial signal. When it becomes the target, teams can improve the number while harming the underlying goal.",
+    "story":[
+      {"speaker":"arun","text":"Great news: people spend twice as long in our help center!","caption":"The dashboard celebrates longer sessions.","scene":"celebrate"},
+      {"speaker":"jo","text":"I've opened seven articles and still can't find how to return this item.","caption":"A long visit hides an unresolved problem.","scene":"puzzled"},
+      {"speaker":"maya","text":"For support, a quick successful answer may be better than a long visit.","caption":"The team reconnects the metric to its purpose.","scene":"think"},
+      {"speaker":"arun","text":"We'll check whether people resolve their problem and review failed searches too.","caption":"Success gains more than one signal.","scene":"test"}
+    ],
+    "insights":["A proxy measures something related to the goal; it is never the whole experience.","Ask how someone could improve a target while making the service worse.","Pair numbers with observation, support feedback, and measures of unwanted effects."],
+    "nuance":"Metrics remain useful. The risk increases when rewards depend heavily on one number and teams stop checking what that number represents.",
+    "quiz":{"question":"Help-center visit length rises, but complaints increase. What should the team investigate?","options":["How to lengthen visits further","Whether users actually resolve their problems","How to remove the complaint channel"],"answer":1,"feedback":["Longer visits may reflect confusion.","Resolution connects measurement to the reason people visit.","Hiding feedback would conceal the problem."]},
+    "action":"For your main metric, write one way it could improve while users suffer. Add a check that would reveal that failure.",
+    "caseStudy":{
+      "title":"YouTube looked beyond clicks",
+      "company":"YouTube",
+      "year":"2012; account published 2021",
+      "evidenceLabel":"Company account",
+      "problem":"YouTube reported that clicks could reward videos whose titles and thumbnails attracted viewers without delivering what they wanted.",
+      "change":"It added watch time to recommendations in 2012 and later used viewer surveys to estimate whether viewing time felt valuable.",
+      "outcome":"YouTube reported an immediate 20% drop in views when watch time was introduced, and acknowledged that watch time alone did not capture satisfaction.",
+      "lesson":"Changing a proxy can lower the old number while pursuing a more meaningful goal; keep checking the replacement too.",
+      "caution":"This is YouTube's own account, not independent proof of overall user welfare or algorithm quality.",
+      "source":{"title":"YouTube: On our recommendation system","url":"https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/"}
+    }
+  },
+  {
+    "id":35,
+    "title":"The Roadmap Ate the User",
+    "concept":"Escalation of commitment",
+    "subtitle":"A plan needs permission to change.",
+    "sourceUrl":"https://productdesignpsychology.com/35-the-roadmap-ate-the-user/",
+    "lesson":"Public commitments can make teams defend an old plan after new evidence weakens it. Reassess whether the work still deserves investment.",
+    "story":[
+      {"speaker":"arun","text":"The roadmap promises a leaderboard this quarter. We need to finish it.","caption":"A date dominates the planning board.","scene":"build"},
+      {"speaker":"jo","text":"I'm learning at my own pace. Ranking me against strangers makes me avoid the lessons.","caption":"Research challenges the feature's purpose.","scene":"puzzled"},
+      {"speaker":"maya","text":"If we planned today with this evidence, would the leaderboard still come first?","caption":"The team reopens the commitment.","scene":"think"},
+      {"speaker":"arun","text":"Let's revise the plan and explain the evidence. Private progress tracking may better serve this group.","caption":"Learning changes the next decision.","scene":"discuss"}
+    ],
+    "insights":["Dates and public promises can start carrying more weight than current user evidence.","People responsible for a decision may feel pressure to defend it when results disappoint.","Review whether a commitment remains worthwhile, alongside checking whether delivery is on schedule."],
+    "nuance":"Changing direction has real costs and obligations. Include those future consequences in the decision, while treating the original promise as revisable.",
+    "quiz":{"question":"New research undermines a feature already promised for next quarter. What is the best next step?","options":["Deliver because the slide already exists","Hide the research until after launch","Review the commitment using current evidence and future costs"],"answer":2,"feedback":["A previous promise does not establish current value.","Delaying evidence protects the plan from learning.","Reassessment makes room for both user value and real obligations."]},
+    "action":"Choose one roadmap item and ask whether you would fund it today. Record what evidence could change its priority.",
+    "caseStudy":{
+      "title":"Taking responsibility made doubling down more likely",
+      "company":"Barry Staw",
+      "year":"1976",
+      "evidenceLabel":"Business decision experiment",
+      "problem":"Staw investigated why decision makers sometimes commit more resources after an investment performs badly.",
+      "change":"Two hundred forty business students made simulated investment decisions under conditions varying personal responsibility and positive or negative results.",
+      "outcome":"Participants allocated the most additional resources to a previously chosen course when they were personally responsible for its negative consequences.",
+      "lesson":"Ownership of a plan can create pressure to defend it precisely when reconsideration is needed.",
+      "caution":"This was a role-playing experiment with students, not direct evidence about a particular company's roadmap.",
+      "source":{"title":"Staw: Knee-Deep in the Big Muddy","url":"https://strategy.sjsu.edu/www.stable/B290/reading/Staw,%20B%20M,%201976,%20Organizational%20Behavior%20and%20Human%20Performance.%2016%20pp%2027-44.pdf"}
+    }
+  },
+  {
+    "id":36,
+    "title":"Better Ship It Than Admit It",
+    "concept":"Sunk cost fallacy",
+    "subtitle":"Past effort cannot make today's choice useful.",
+    "sourceUrl":"https://productdesignpsychology.com/36-better-ship-it-than-admit-it/",
+    "lesson":"Irrecoverable effort can make stopping feel wasteful. Decide using future costs, benefits, and alternatives rather than trying to justify the past.",
+    "story":[
+      {"speaker":"arun","text":"We spent three months on this animated tour. Surely we should release it.","caption":"A nearly finished feature feels hard to abandon.","scene":"build"},
+      {"speaker":"jo","text":"The tour keeps playing while I'm trying to create my first invoice.","caption":"Testing exposes an unwelcome obstacle.","scene":"puzzled"},
+      {"speaker":"maya","text":"If this arrived today with no history, would it improve the experience enough to ship?","caption":"Maya separates the product from its past cost.","scene":"think"},
+      {"speaker":"arun","text":"No. We'll keep the useful illustrations and stop the tour before it creates more work.","caption":"Some learning survives without the feature.","scene":"discuss"}
+    ],
+    "insights":["A sunk cost is effort or money that cannot be recovered whichever option you choose.","Shipping can feel like rescuing past effort even when it adds future support and maintenance costs.","Compare what happens from today onward, including useful assets you can reuse."],
+    "nuance":"Remaining costs, cancellation penalties, future benefits, and salvage value still matter. Ignoring sunk costs does not mean automatically abandoning difficult work.",
+    "quiz":{"question":"A confusing feature took months to build. Which fact best supports deciding whether to continue?","options":["Expected future user value compared with remaining costs","How exhausting last month was","How impressive the original demo looked"],"answer":0,"feedback":["This compares the consequences still available to change.","Past effort is real but cannot be recovered by shipping poor work.","A past impression does not establish future value."]},
+    "action":"Review one struggling feature. Compare continuing, changing, and stopping using only future consequences and recoverable value.",
+    "caseStudy":{
+      "title":"Theater tickets and the pull of money already spent",
+      "company":"Hal Arkes and Catherine Blumer",
+      "year":"1985",
+      "evidenceLabel":"Field experiment",
+      "problem":"Researchers asked whether the amount already paid for a theater subscription would influence later attendance.",
+      "change":"Some season-ticket buyers received unexpected discounts, creating different initial costs for access to the same theater series.",
+      "outcome":"Customers who paid more attended more performances during the following six months, consistent with an influence of sunk costs.",
+      "lesson":"What people already paid can influence later behavior even after the purchase cannot be undone.",
+      "caution":"Attendance is not necessarily harmful. This experiment illustrates sensitivity to past cost; it does not prove why a company shipped a failure.",
+      "source":{"title":"Arkes and Blumer: The Psychology of Sunk Cost","url":"https://www.sciencedirect.com/science/article/pii/0749597885900494"}
+    }
+  },
+  {
+    "id":37,
+    "title":"You Design the Same Mistakes",
+    "concept":"Organizational and transactive memory",
+    "subtitle":"Save the reasoning, not just the result.",
+    "sourceUrl":"https://productdesignpsychology.com/37-you-design-the-same-mistakes/",
+    "lesson":"Teams forget why decisions were made when knowledge stays in people's heads. Preserve context and check earlier learning before starting again.",
+    "story":[
+      {"speaker":"arun","text":"Let's replace the library's search box with category tiles. Fresh start!","caption":"A new proposal enters the backlog.","scene":"build"},
+      {"speaker":"maya","text":"Didn't we test that last year? The decision file only says 'keep search.'","caption":"The outcome survived; the reasoning did not.","scene":"puzzled"},
+      {"speaker":"jo","text":"I remember those tiles. I couldn't tell which category held the book I wanted.","caption":"A returning user supplies missing context.","scene":"discuss"},
+      {"speaker":"arun","text":"We'll find the research and record who tested it, what failed, and what has changed since.","caption":"History becomes usable evidence.","scene":"test"}
+    ],
+    "insights":["Team knowledge includes documents and an informal map of who knows what.","A decision record should preserve the problem, alternatives, evidence, constraints, and reasons.","Make earlier learning findable during onboarding and before reopening a familiar debate."],
+    "nuance":"Past failure is not a permanent ban. Users, technology, and constraints change; preserve enough context to judge whether the old lesson still applies.",
+    "quiz":{"question":"A new teammate proposes an idea rejected two years ago. What should you do?","options":["Reject it because it is old","Find the earlier evidence and compare today's conditions","Repeat the project without checking"],"answer":1,"feedback":["Changed conditions might justify trying again.","Context helps distinguish useful reconsideration from repeating a mistake.","Starting from zero may waste learning already available."]},
+    "action":"Write a short record for one recent decision: problem, evidence, alternatives, choice, constraints, and when to revisit it.",
+    "caseStudy":{
+      "title":"Google makes incidents teach the next team",
+      "company":"Google Site Reliability Engineering",
+      "year":"2016",
+      "evidenceLabel":"Documented company practice",
+      "problem":"Service incidents can recur if teams fix the immediate failure without preserving causes and follow-up work.",
+      "change":"Google describes blameless postmortems recording impact, contributing causes, response, and preventive actions, with collaboration and knowledge sharing throughout the process.",
+      "outcome":"The practice creates written incident records and improvement actions intended to reduce recurrence. The chapter does not supply a controlled numerical estimate of its effect.",
+      "lesson":"A useful memory explains why something happened and what should change next.",
+      "caution":"This is operational practice rather than a causal study of product-design decisions; documentation still needs ownership and use.",
+      "source":{"title":"Google SRE: Postmortem Culture—Learning from Failure","url":"https://sre.google/sre-book/postmortem-culture/"}
+    }
+  },
+  {
+    "id":38,
+    "title":"You Solved the Wrong Problem",
+    "concept":"Problem framing",
+    "subtitle":"Check the question before polishing the answer.",
+    "sourceUrl":"https://productdesignpsychology.com/38-you-solved-the-wrong-problem/",
+    "lesson":"A brief's wording narrows the possible answers. Investigate the underlying need and surrounding system before committing to a solution.",
+    "story":[
+      {"speaker":"arun","text":"The brief says to make the appointment button bigger. Easy enough.","caption":"A proposed solution arrives as a problem.","scene":"build"},
+      {"speaker":"jo","text":"I can find the button. I just don't know whether this appointment can happen after work.","caption":"The obstacle is scheduling uncertainty.","scene":"puzzled"},
+      {"speaker":"maya","text":"Then our question is how people find a workable appointment, including opening hours and availability.","caption":"The frame expands beyond one control.","scene":"think"},
+      {"speaker":"arun","text":"Let's show available times earlier and test the full booking journey.","caption":"The next experiment addresses the actual need.","scene":"test"}
+    ],
+    "insights":["A request to change a component may already assume the cause of the problem.","Try more than one explanation for the same observed behavior.","Consider the wider journey: policies, offline steps, other people, and consequences after the screen."],
+    "nuance":"Reframing is a way to test assumptions, not an excuse for endless discovery. Choose a useful next experiment and update the frame as evidence arrives.",
+    "quiz":{"question":"A brief requests a larger booking button, but users worry about appointment times. What should change?","options":["Only the button size","The color palette","The problem statement and experiment"],"answer":2,"feedback":["Size does not address the observed uncertainty.","A visual refresh is unrelated to the concern.","Frame the work around finding a suitable appointment, then test a relevant change."]},
+    "action":"Rewrite one feature request as a user problem without naming a solution. List two alternative causes and evidence that could distinguish them.",
+    "caseStudy":{
+      "title":"A prison visit involves more than a booking",
+      "company":"UK Ministry of Justice",
+      "year":"2021",
+      "evidenceLabel":"Government service assessment",
+      "problem":"Research found that prison visitors needed to understand what would happen during a visit and how to prepare, beyond reserving a slot.",
+      "change":"The team audited existing guidance and researched these needs, then explored how to include guidance and support in the booking journey.",
+      "outcome":"Assessors praised attention to the whole problem and emotional support, while requesting further research on access needs and the wider visit process.",
+      "lesson":"A successful transaction can still leave the larger human need unmet.",
+      "caution":"An alpha assessment documents work and recommendations; it does not demonstrate a measured improvement in completed visits.",
+      "source":{"title":"GOV.UK: Visit Someone in Prison service assessment","url":"https://www.gov.uk/service-standard-reports/visit-someone-in-prison"}
+    }
+  },
+  {
+    "id":39,
+    "title":"Research as Alibi",
+    "concept":"Motivated reasoning and confirmation bias",
+    "subtitle":"A study must be able to change the plan.",
+    "sourceUrl":"https://productdesignpsychology.com/39-research-as-alibi/",
+    "lesson":"Attachment to an idea can shape recruitment, questions, and interpretation. Decide in advance what evidence would make you reconsider.",
+    "story":[
+      {"speaker":"arun","text":"Let's interview our biggest fans to confirm that people want the social feed.","caption":"The desired conclusion arrives before the study.","scene":"build"},
+      {"speaker":"jo","text":"I stopped using the app because I wanted quiet reading, not more social updates.","caption":"An excluded perspective changes the picture.","scene":"discuss"},
+      {"speaker":"maya","text":"We need relevant users beyond fans, neutral questions, and a clear reason we might stop.","caption":"The research plan becomes a genuine test.","scene":"think"},
+      {"speaker":"arun","text":"We'll investigate whether sharing solves a meaningful problem before choosing a feed.","caption":"The team makes room for an unwelcome answer.","scene":"test"}
+    ],
+    "insights":["Bias can enter through who participates, how questions are asked, and which findings reach the presentation.","Evidence for a real problem does not automatically validate your proposed solution.","Set decision criteria before results arrive and preserve contradictory observations during synthesis."],
+    "nuance":"A study that confirms an idea is not automatically biased. Judge whether its design allowed credible disconfirmation and whether conclusions fit the evidence.",
+    "quiz":{"question":"A team wants research to validate a feature already built. Which preparation is most useful?","options":["Define findings that would trigger a change or stop","Recruit only enthusiastic customers","Collect only favorable quotes"],"answer":0,"feedback":["A real decision rule makes the study capable of changing the plan.","That sample could miss the people the product fails.","Selective reporting conceals relevant evidence."]},
+    "action":"Before your next study, write one specific finding that would change the project. Check recruitment and questions for opportunities to discover it.",
+    "caseStudy":{
+      "title":"Unwelcome results received tougher scrutiny",
+      "company":"Peter Ditto and David Lopez",
+      "year":"1992",
+      "evidenceLabel":"Experimental research",
+      "problem":"Researchers examined whether people required different amounts of evidence for conclusions they preferred and conclusions they disliked.",
+      "change":"In two experiments, participants received favorable or unfavorable results from a purported medical test, and researchers observed their reactions and further checking.",
+      "outcome":"Those given unfavorable results took longer to accept completion, were more likely to retest, and rated the test as less accurate.",
+      "lesson":"Apply comparable scrutiny to evidence that supports your design and evidence that challenges it.",
+      "caution":"These experiments were not product research studies. They illustrate a reasoning pattern rather than diagnosing any particular team's intentions.",
+      "source":{"title":"Ditto and Lopez: Motivated Skepticism","url":"https://fbaum.unc.edu/teaching/articles/jpsp-1992-Ditto.pdf"}
+    }
+  },
+  {
+    "id":40,
+    "title":"Now You Know Too Much",
+    "concept":"Ethical persuasion and dark patterns",
+    "subtitle":"Use influence to support an informed choice.",
+    "sourceUrl":"https://productdesignpsychology.com/40-now-you-know-too-much/",
+    "lesson":"Defaults, urgency, and friction influence behavior. Use them to help people pursue their goals with clear information and meaningful control.",
+    "story":[
+      {"speaker":"arun","text":"We could hide 'No thanks' under settings. More people would join the mailing list.","caption":"A conversion idea enters the design review.","scene":"build"},
+      {"speaker":"jo","text":"I want the receipt, but I don't want promotional messages. Where do I say that?","caption":"The interface obscures a valid choice.","scene":"puzzled"},
+      {"speaker":"maya","text":"If people understood how we arranged this, would they feel helped or pushed past their choice?","caption":"The team examines who benefits.","scene":"think"},
+      {"speaker":"arun","text":"We'll make both choices clear and let people change their preference later.","caption":"Understanding and control become success criteria.","scene":"test"}
+    ],
+    "insights":["The same psychological mechanism can help users act or steer them against their intentions.","False deadlines, hidden costs, misleading labels, and difficult cancellation undermine informed choice.","Check whether people understand the commitment and can decline or reverse it without unreasonable effort."],
+    "nuance":"Persuasion is not inherently deceptive. Assess truthfulness, user goals, control, and consequences; a higher acceptance rate alone does not show a better experience.",
+    "quiz":{"question":"Hiding a refusal option increases sign-ups. What is the best interpretation?","options":["Everyone wanted the offer","The interface may have obstructed informed choice","The refusal option was unnecessary"],"answer":1,"feedback":["Sign-ups alone cannot reveal informed preference.","Added friction can change behavior without improving understanding or value.","A lower refusal rate does not make refusal irrelevant."]},
+    "action":"Audit one acceptance and refusal flow. Make terms clear, check that both choices are findable, and remove any invented urgency.",
+    "caseStudy":{
+      "title":"A missing refusal button changed cookie choices",
+      "company":"Nouwens, Liccardi, Veale, Karger, and Kagal",
+      "year":"2020",
+      "evidenceLabel":"Consent interface experiment",
+      "problem":"Researchers investigated how common consent interfaces influenced people's choices about cookies.",
+      "change":"A forty-participant experiment compared eight common consent designs, including whether an opt-out button appeared on the first screen.",
+      "outcome":"Removing the first-screen opt-out increased consent by 22–23 percentage points in the experiment. The interface changed behavior without changing the underlying offer.",
+      "lesson":"More acceptance can reflect the design of the refusal path rather than stronger user preference.",
+      "caution":"The study tested particular designs with forty participants; the size of the effect should not be assumed for every product.",
+      "source":{"title":"Nouwens and colleagues: Dark Patterns after the GDPR","url":"https://arxiv.org/abs/2001.02479"}
+    }
+  }
+]
